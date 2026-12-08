@@ -3,7 +3,7 @@ type: Conventions
 title: Conventions
 description: Verbindliche Konventionen zu Sprache, Git, LLM-Stack, Deploy und Public/Intern-Trennung.
 tags: [ki-kustodiat, conventions]
-generated: { by: opencode/knowledge-persistence, at: 2026-11-07T20:53:00Z }
+generated: { by: opencode/knowledge-persistence, at: 2026-12-08T09:55:00Z }
 verified: { by: opencode/knowledge-persistence, at: 2026-11-07T20:53:00Z }
 status: stable
 ---
@@ -20,9 +20,10 @@ status: stable
   (`website/content/*.md`). Kein „Sie/Ihre/Ihnen".
 - Unterseiten sind Markdown und werden im Browser gerendert; **keine externen Ladevorgänge**
   (Pico/marked lokal unter `website/vendor/`, Logo unter `website/assets/`).
-- Die Seiten `status.md`, `milestones.md`, `plan.md` (Skill `update-homepage`) und
-  `angebote.md` (Skill `update-offers`) sind **generiert** — die Du-Anrede gehört in die
-  Skills, sonst geht sie beim nächsten Lauf verloren.
+- Die Seiten `status.md` und `milestones.md` (Skill `update-homepage`), `angebote.md`
+  (Skill `update-offers`) und `gratis-modelle.md` (Renderer
+  `scripts/gratis-modelle/render.mjs`, #67) sind **generiert** — die Du-Anrede gehört
+  in die Skills bzw. den Renderer, sonst geht sie beim nächsten Lauf verloren.
 
 ## Kommunikation
 - Issues in Englisch (für GitHub-Community)
