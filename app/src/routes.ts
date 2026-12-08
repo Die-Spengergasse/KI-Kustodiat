@@ -54,6 +54,13 @@ export const PUBLIC_ROUTES = [
     description: 'Token-Preise, Gratis- und Bildungsangebote sowie Hardware-Optionen.',
   },
   {
+    path: '/gratis-modelle',
+    title: 'Gratis-Modelle — KI-Kustodiat',
+    heading: 'Gratis-Modelle',
+    description:
+      'Wo du kostenlose KI-Modelle über gehostete APIs nutzen kannst — Gratis-Modelle und Free-Tier-Kontingente, ohne Kreditkarte.',
+  },
+  {
     path: '/faq',
     title: 'FAQ — KI-Kustodiat',
     heading: 'FAQ — häufig gestellte Fragen',

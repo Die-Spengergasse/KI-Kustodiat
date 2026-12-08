@@ -99,7 +99,7 @@ step "Build (Client + SSR + Prerender)"
 # ── 2. dist prüfen ──────────────────────────────────────────────────────────
 step "Build-Artefakte prüfen"
 for required in index.html 404.html tokens.html tokens-fallback.html sitemap.xml robots.txt \
-  status/index.html angebote/index.html faq/index.html milestones/index.html \
+  status/index.html angebote/index.html gratis-modelle/index.html faq/index.html milestones/index.html \
   anleitung/tokens/index.html anleitung/openwebui/index.html; do
   [ -s "$APP_DIR/dist/$required" ] || die "dist/$required fehlt oder ist leer"
 done

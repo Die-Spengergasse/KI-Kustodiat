@@ -19,6 +19,7 @@ export const PUBLIC_PAGE_COMPONENTS: Record<PublicRoutePath, PageComponent> = {
   '/status': MarkdownPage,
   '/milestones': MarkdownPage,
   '/angebote': MarkdownPage,
+  '/gratis-modelle': MarkdownPage,
   '/faq': MarkdownPage,
   '/anleitung/tokens': MarkdownPage,
   '/anleitung/openwebui': MarkdownPage,

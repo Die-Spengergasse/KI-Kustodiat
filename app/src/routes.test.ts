@@ -15,6 +15,7 @@ const EXPECTED_PATHS = [
   '/status',
   '/milestones',
   '/angebote',
+  '/gratis-modelle',
   '/faq',
   '/anleitung/tokens',
   '/anleitung/openwebui',

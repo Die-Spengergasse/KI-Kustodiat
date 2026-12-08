@@ -76,41 +76,17 @@ const PAGES = [
       { level: 2, text: 'Hardware für eigene Inferenz' },
       { level: 3, text: 'Kompaktklasse (bis ca. 192 GB Speicher)' },
       { level: 3, text: 'Regal-/Server-Klasse (ab 256 GB Speicher)' },
+      { level: 3, text: 'Was Parallelität begrenzt' },
       { level: 3, text: 'Beschaffungsweg über die BBG' },
     ],
+    // The offers job (`update-offers`, #32) regenerates this page weekly, so the
+    // exact label list cannot be asserted (it drifted within four weeks, found
+    // 2026-12-08 in #67). Assert the stable subset instead: the links from the
+    // word-identical fixed blocks plus the closing line. `linksMustContain`
+    // marks that mode; hand-written pages keep the exact list.
+    linksMustContain: true,
     links: [
       '← Zur Startseite',
-      'Preisseite',
-      'Preisseite',
-      'Preisseite',
-      'Preisseite',
-      'Modell-/Preisseite',
-      'Preisseite',
-      'Preisseite',
-      'Preisseite',
-      'Preisseite',
-      'Rate-Limits',
-      'Preisseite',
-      'Katalog-API',
-      'Azure for Students',
-      'GitHub Docs',
-      'Preisseite',
-      'Apple Newsroom',
-      'VideoCardz',
-      'ComputingForGeeks',
-      'ComputingForGeeks',
-      'NVIDIA',
-      'tech-insider',
-      'Apple Specs',
-      'ComputingForGeeks',
-      'NVIDIA',
-      'Spheron',
-      'Apple Specs',
-      'TechRepublic',
-      'UpStation',
-      'UpStation',
-      'UpStation',
-      'UpStation',
       'Aktuelle Verträge',
       'Aktuelle Ausschreibungen',
       'SSN 2026-3 im Vergabeportal',
@@ -221,7 +197,16 @@ test.describe('markdown pages at real paths', () => {
       expect(await visibleHeadings(page, 'main h1, main h2, main h3, main h4')).toEqual(
         pageDef.headings,
       )
-      expect(await visibleLinkLabels(page)).toEqual(pageDef.links)
+      const labels = await visibleLinkLabels(page)
+      if ('linksMustContain' in pageDef && pageDef.linksMustContain) {
+        // Generated weekly (see the entry comment): assert the stable subset,
+        // not an exact list.
+        for (const link of pageDef.links) {
+          expect(labels, link).toContain(link)
+        }
+      } else {
+        expect(labels).toEqual(pageDef.links)
+      }
 
       // The old hash router is gone: no `.md` targets and no `#/…` links left.
       await expect(page.locator('a[href$=".md"]')).toHaveCount(0)

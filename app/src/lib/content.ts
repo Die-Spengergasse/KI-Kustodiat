@@ -12,6 +12,7 @@
 import anleitungTokensMarkdown from '../../../website/content/anleitung/tokens.md?raw'
 import angeboteMarkdown from '../../../website/content/angebote.md?raw'
 import faqMarkdown from '../../../website/content/faq.md?raw'
+import gratisModelleMarkdown from '../../../website/content/gratis-modelle.md?raw'
 import homeMarkdown from '../../../website/content/index.md?raw'
 import milestonesMarkdown from '../../../website/content/milestones.md?raw'
 import anleitungOpenWebUiMarkdown from '../../../website/content/anleitung/openwebui.md?raw'
@@ -23,6 +24,7 @@ export const CONTENT_MARKDOWN: Record<PublicRoutePath, string> = {
   '/status': statusMarkdown,
   '/milestones': milestonesMarkdown,
   '/angebote': angeboteMarkdown,
+  '/gratis-modelle': gratisModelleMarkdown,
   '/faq': faqMarkdown,
   '/anleitung/tokens': anleitungTokensMarkdown,
   '/anleitung/openwebui': anleitungOpenWebUiMarkdown,

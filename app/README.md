@@ -229,6 +229,7 @@ echte DB und das echte Gateway.
 | `/status`              | `dist/status/index.html`              |
 | `/milestones`          | `dist/milestones/index.html`          |
 | `/angebote`            | `dist/angebote/index.html`            |
+| `/gratis-modelle`      | `dist/gratis-modelle/index.html`      |
 | `/faq`                 | `dist/faq/index.html`                 |
 | `/anleitung/tokens`    | `dist/anleitung/tokens/index.html`    |
 | `/anleitung/openwebui` | `dist/anleitung/openwebui/index.html` |
