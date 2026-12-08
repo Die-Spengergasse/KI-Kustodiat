@@ -1,5 +1,8 @@
 # Persistence Log
 
+## 2026-12-08 (Nachlauf, #67 geschlossen)
+* **Update**: [STATE.md](STATE.md), [HANDOFF.md](HANDOFF.md) — Issue #67 geschlossen; Probejob (manuell, 08:48–08:59) grün mit Commit `90ebd91`: Agent ergänzte im Lauf selbst die offenen NVIDIA-Katalogeinträge (Katalog 71 Einträge) und 5 Fundstellen; offen bleiben Reddit-Unlock (User-Aktion) und Rest-Belege (NVIDIA-Credits, Cloudflare-Modelle, tok/s).
+
 ## 2026-12-08
 * **New**: [decisions/2026-12-08-gratis-modelle-seite-mit-ernte-und-fundstellen.md](decisions/2026-12-08-gratis-modelle-seite-mit-ernte-und-fundstellen.md) — Gratis-Modelle-Seite (#67): Ernte ohne LLM → Agent kuratiert → Renderer schreibt; Aufnahmeregel „gehostet + ohne Bezahlschritt", Fundstellen-Archiv mit `umgebung`-Trennung, Reddit nicht angebunden.
 * **Update**: [STATE.md](STATE.md), [HANDOFF.md](HANDOFF.md), [state/completed-2026.md](state/completed-2026.md) — Gratis-Modelle-Seite live (#67): Route, Pipeline, Timer Di 06:00, 6 geprüfte Anbieter / 44 Modelle; offen = Reddit-Unlock (User-Aktion) und Rest-Belege beim ersten Timer-Lauf.

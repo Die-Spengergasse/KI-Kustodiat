@@ -11,7 +11,7 @@ status: stable
 # STATE — KI-Kustodiat
 
 ## Current Focus
-2026-12-08: **Gratis-Modelle-Seite live mit wöchentlichem Job (#67)** — Route
+2026-12-08: **Gratis-Modelle-Seite live mit wöchentlichem Job (#67 geschlossen, Probejob grün)** — Route
 `/gratis-modelle` (Startseiten-Kachel + Angebots-Querverweis), wöchentlicher
 Lauf Di 06:00 (`update-gratis-modelle.timer`): `harvest.mjs` erntet offizielle
 Endpoints (OpenRouter, OpenCode Console, NVIDIA) ohne LLM, der Agent kuratiert
