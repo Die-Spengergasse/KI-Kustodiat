@@ -3,7 +3,7 @@ type: Pitfalls
 title: "Pitfalls — Werkzeuge, Git und Betriebs-Hygiene"
 description: "CLI-Verhalten, Git-Push, SSH, sudo und Datei-Modi."
 tags: [ki-kustodiat, pitfalls, tooling-git-ops]
-generated: { by: opencode/knowledge-persistence, at: 2026-11-13T10:30:00Z }
+generated: { by: opencode/knowledge-persistence, at: 2026-12-08T09:40:00Z }
 verified: { by: opencode/knowledge-persistence, at: 2026-11-07T21:13:47Z }
 status: stable
 ---
@@ -19,3 +19,6 @@ status: stable
 - **`sudo cat > /etc/…` schreibt nichts (2026-10-29):** Die Umleitung wird von der aufrufenden Shell ausgewertet, *bevor* `sudo` läuft — die Datei bleibt leer bzw. das Schreiben scheitert mit „Permission denied", während der Befehl trotzdem weiterläuft. Für Dateien unter `/etc` immer `sudo tee` bzw. `install -m 644 -o root -g root <quelle> <ziel>` verwenden und danach `nginx -t` prüfen.
 - **`git push` nach parallelem Remote-Commit wird rejected — erst `git pull --rebase`, dann pushen (2026-11-07, opencode-helpers#127):** Während der Session hatte ein anderer Host die Trunk-Linie bewegt; der Push scheiterte mit `fetch first`. Ein Rebase auf `origin/main` löst das kollisionsfrei (keine gemeinsamen Dateien), Force-Push ist nicht nötig. Trunk-Regel bleibt: direkt auf `main`, keine Feature-Branches.
 - **Neue Files erben die Session-umask (oft 600) — `index.md`/`log.md` brauchen 644 (2026-11-07, #58):** Im selben Verzeichnis liegen teils bewusst sensible Files mit mode 600; neu erzeugte OKF-Files erbten beim Anlegen dennoch nur die umask. Git trackt nur das Executable-Bit — der Modus bleibt host-lokal und ist auf anderen Hosts anders. Nach dem Anlegen bewusst setzen (`chmod 644`), damit der Index für alle Leser der Wissensbank öffnet.
+- **`node --test <verzeichnis>` schlägt auf Node 24 fehl — Testdateien explizit angeben (verifiziert 2026-12-08, #67):** `node --test scripts/gratis-modelle/` endet mit `MODULE_NOT_FOUND` (CJS-Loader versucht, das Verzeichnis als Modul zu laden); `node --test scripts/gratis-modelle/render.test.mjs scripts/gratis-modelle/validate.test.mjs` läuft sauber. In Runbook/Runner deshalb immer die Dateien nennen, nicht das Verzeichnis.
+- **`toLocaleString('de-AT')` gruppiert auf diesem Node mit schmalen Leerzeichen statt Punkten (verifiziert 2026-12-08, #67):** Das Ergebnis hängt am mitgelieferten ICU-Data-Set — `1000000` kam als `1 000 000` (U+202F) zurück, nicht als `1.000.000`. Für generierte Seiten/Dateien mit Zahlen deshalb eigene Gruppierung (`String(w).replace(/\B(?=(\d{3})+(?!\d))/g, '.')`) — deterministisch und ICU-unabhängig.
+- **Backticks in `git commit -m "…"` werden von der Shell ausgeführt — Message-Inhalte verschwinden still (beobachtet 2026-12-08, #67):** Eine Commit-Message mit `` `site:` `` verlor genau diesen Teil (leere Command-Substitution), ohne dass der Commit fehlschlug. Für Messages mit Backticks, `$` oder `!` die Message in eine Datei schreiben und `git commit -F <datei>` verwenden — oder Backticks in Messages ganz vermeiden.

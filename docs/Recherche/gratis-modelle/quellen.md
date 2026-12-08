@@ -22,8 +22,20 @@ hängt unten an. Die Daten selbst liegen in `anbieter.json`, `katalog.json` und
 | `models.dev/api.json` | öffentlich | ⚠ **nur zur Anbieter-Entdeckung**: 329 Provider, aber OpenCode dort 57 „Gratis“-Modelle gegenüber 12 offiziell; Preis 0 heißt nicht „für alle gratis“ |
 
 Unlock-Pfad Reddit: alte OAuth-Apps unter `reddit.com/prefs/apps` widerrufen oder
-eine bestehende „script“-App wiederverwenden; dann Client-ID/Secret in eine Env-Datei
+eine bestehende „script"-App wiederverwenden; dann Client-ID/Secret in eine Env-Datei
 auf kik (nie ins Repo) und den Reddit-Adapter im Skill nachziehen.
+
+Offizielle Rahmenbedingungen für den späteren Adapter (Reddit Data API Wiki,
+Stand 11.05.2026, geprüft über Wayback-Kopie 2026-12-05): OAuth ist Pflicht
+(Undefinierte Clients werden gedrosselt/geblockt), Free-Tier = **100 Queries pro
+Minute je OAuth-Client-ID** (gleitendes 10-Minuten-Fenster), User-Agent-Format
+`<platform>:<app-id>:<version> (by /u/<name>)`. robots.txt gilt laut Reddit
+ausdrücklich „for search engines, not Data API users" — der API-Weg ist der
+saubere. **Retention-Regel**: gelöschte Inhalte müssen auch bei uns gelöscht
+werden (empfohlen routinemäßig ≤48 h; Aufbewahren gelöschter Inhalte ist
+Vertragsverstoß). Deshalb: Standard ist die Paraphrase, Zitat optional kurz,
+kein Autor speichern, und jeder Lauf prüft aktive Fundstellen auf
+`[removed]`/404 (`status: "entfernt"`).
 
 ## Suchprotokoll
 
