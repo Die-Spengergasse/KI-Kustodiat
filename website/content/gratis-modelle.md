@@ -30,7 +30,7 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 |---|---|---|---|---|---|---|
 | OpenRouter | Gratis-Varianten (:free) bekannter offener Modelle, dazu Stealth- und Preview-Modelle zum Ausprobieren | OpenAI-kompatible API — Ein Konto genügt; mehr Gratis-Anfragen pro Tag gibt es erst mit gekauftem Guthaben | 20 Anfragen/Minute; 50 Anfragen/Tag unter 10 gekauften Credits, sonst 1000/Tag | ⚠ Trainingsnutzung belegt — [Quelle](https://openrouter.ai/docs/guides/privacy/provider-logging.md) | 2026-12-08 | [Quelle](https://openrouter.ai/docs/api-reference/limits) |
 | OpenCode Console | Free-Modelle, darunter mehrere Stealth-Modelle großer Labs zum Ausprobieren | nur im OpenCode-Client — Free-Modelle sind bewusst auf den OpenCode-Client beschränkt; bezahlte Modelle gehen aus jedem Client | je Modell unterschiedlich | laut Anbieter keine | 2026-12-08 | [Quelle](https://opencode.ai/docs/zen/) |
-| NVIDIA NIM | Trial-Katalog (Nemotron, Gemma, Kimi, Mistral Large u. a.) mit Start-Credits | OpenAI-kompatible API — Free-Tier für alle Modelle ohne Kreditkarte (build.nvidia.com/llms.txt); Nutzung gilt als Trial und wird protokolliert | Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert | ⚠ Speicherung belegt — [Quelle](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf) | 2026-12-08 | [Quelle](https://docs.api.nvidia.com/nim/) |
+| NVIDIA NIM | Trial-Katalog mit Chat-, Coding-, Embedding- und Safety-Modellen (Nemotron, Gemma, Kimi, Mistral Large, Step 5, Laguna u. a.) | OpenAI-kompatible API — Free-Tier für alle Modelle ohne Kreditkarte (build.nvidia.com/llms.txt); Nutzung gilt als Trial und wird protokolliert | Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert | ⚠ Speicherung belegt — [Quelle](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf) | 2026-12-08 | [Quelle](https://docs.api.nvidia.com/nim/) |
 | Groq | Free Plan: GPT-OSS 120B/20B, Qwen3.8 27B, Whisper large-v3 (Spracherkennung) | OpenAI-kompatible API — Free Plan dokumentiert; ob die Anmeldung ohne Kreditkarte dauerhaft gilt, ist noch offen | je Modell, z. B. gpt-oss-120b: 30 RPM, 1.000 Anfragen/Tag, 8K TPM, 200K TPD; Whisper: 20 RPM, 7.200 Audio-Sekunden/Tag | k. A. | 2026-12-08 | [Quelle](https://console.groq.com/docs/rate-limits) |
 | Google AI Studio (Gemini API) | Free Tier: Chat, Live, TTS, Spracherkennung, Embeddings; Bildgenerierung (Nano Banana) nur im AI-Studio-UI, nicht per API | Gemini API (Google-Konto) — Nutzungsstufe „Free“ ohne Billing; manche Projekte brauchen eine Verifikation | je Modell, nicht mehr statisch publiziert — AI Studio zeigt die aktuellen Limits; publiziert sind z. B. Gemini Decision 1: 200 RPM / 10.000 RPD | ⚠ Trainingsnutzung belegt — [Quelle](https://ai.google.dev/gemini-api/docs/pricing) | 2026-12-08 | [Quelle](https://ai.google.dev/gemini-api/docs/pricing) |
 
@@ -80,37 +80,37 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 | Modell | Parameter | Kontext | Fähigkeiten | tok/s | Stand | Quelle |
 |---|---|---|---|---|---|---|
 | **AI Synthetic Video Detector** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Arctic Embed L** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Cosmos Reason2 8B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Gemma 3 12B IT** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Gemma 3 4B IT** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Gliner2 PII** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Arctic Embed L** ⚠4 | 334 M — [Quelle](https://huggingface.co/Snowflake/snowflake-arctic-embed-l) | k. A. | Embeddings | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Cosmos Reason2 8B** ⚠4 | 8 B (laut Modellname) | k. A. | Reasoning, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Gemma 3 12B IT** ⚠4 | 12 B — [Quelle](https://huggingface.co/google/gemma-3-12b-it) | k. A. | Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Gemma 3 4B IT** ⚠4 | 4 B — [Quelle](https://huggingface.co/google/gemma-3-4b-it) | k. A. | Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **GLiNER2 PII** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **GLM 5.3 Flash** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Inkling 2 Small** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Ising Calibration 1.5 31B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Inkling 2 Small** ⚠4 | 594 B (17B aktiv) — [Quelle](https://huggingface.co/thinkingmachines/Inkling-2-Small) | k. A. | Coding, Tools, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Ising Calibration 1.5 31B** ⚠4 | 31 B (laut Modellname) | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **Kimi K3.1 Pro** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Laguna XS 2.1** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Llama 3.1 Nemoguard 8B Topic Control** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Llama 3.1 Nemotron Safety Guard 8B V3** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Llama 3.2 Nemoretriever 1B VLM Embed V1** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Llama 3.2 NV Embedqa 1B V1** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Minimax M3.1 Flash** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Laguna XS 2.1** ⚠4 | 33 B (3B aktiv) — [Quelle](https://huggingface.co/poolside/Laguna-XS-2.1) | k. A. | Coding, Tools | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Llama 3.1 NemoGuard 8B Topic Control** ⚠4 | 8 B (laut Modellname) | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Llama 3.1 Nemotron Safety Guard 8B v3** ⚠4 | 8 B — [Quelle](https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3) | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Llama 3.2 NeMo Retriever 1B VLM Embed** ⚠4 | 1 B (laut Modellname) | k. A. | Embeddings, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Llama 3.2 NV EmbedQA 1B** ⚠4 | 1 B (laut Modellname) | k. A. | Embeddings | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **MiniMax M3.1 Flash** ⚠4 | 428 B (23B aktiv) — [Quelle](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | k. A. | Coding, Tools, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **Mistral Large 4** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **Nemotron 3 Nano Omni** ⚠4 | 33 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16) | k. A. | Reasoning, Audio, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **Nemotron 3 Ultra 550B** ⚠4 | 561 B (55B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16) | k. A. | Reasoning | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nemotron 3.5 BOLT E4B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nemotron 3.5 Content Safety** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nemotron 3.5 Embed 1B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nemotron 3.5 Embed 8B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nemotron 3.5 Lightning 30B A3B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nemotron 3.5 Super VL 120B A12B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Nemotron 3.5 Bolt E4B** ⚠4 | 8 B (4B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16) | k. A. | Reasoning, Tools | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Nemotron 3.5 Content Safety** ⚠4 | 4 B — [Quelle](https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety) | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Nemotron 3.5 Embed 1B** ⚠4 | 1 B (laut Modellname) | k. A. | Embeddings | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Nemotron 3.5 Embed 8B** ⚠4 | 8 B (laut Modellname) | k. A. | Embeddings | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Nemotron 3.5 Lightning 30B A3B** ⚠4 | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. | Reasoning, Tools | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Nemotron 3.5 Super VL 120B A12B** ⚠4 | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. | Reasoning, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **NV EmbedQA** ⚠4 | k. A. | k. A. | Embeddings | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **NV Embedqa Mistral 7B V2** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Nvclip** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **PPLX Decider V1.3** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **NV EmbedQA Mistral 7B v2** ⚠4 | 7 B (laut Modellname) | k. A. | Embeddings | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **NVCLIP** ⚠4 | k. A. | k. A. | Embeddings, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **PPLX Decider v1.3** ⚠4 | 27 B (laut Modellname) | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 | **Riva Translate** ⚠4 | 4 B (laut Modellname) | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **Starcoder2 15B** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
-| **STEP 5 Preview** ⚠4 | k. A. | k. A. | k. A. | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **StarCoder2 15B** ⚠4 | 16 B — [Quelle](https://huggingface.co/bigcode/starcoder2-15b) | k. A. | Coding | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
+| **Step 5 Preview** ⚠4 | 600 B (27B aktiv) — [Quelle](https://huggingface.co/stepfun-ai/Step-5-Preview) | k. A. | Coding, Reasoning, Tools, Bildverstehen | k. A. | 2026-12-08 | [Katalog](https://docs.api.nvidia.com/nim/) |
 
 ### Groq
 
@@ -143,13 +143,19 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 | **DeepSeek V4.1 Flash (Free)** | OpenCode Console | k. A. | k. A. |
 | **GPT-OSS 120B** | Groq | 117 B (5,1B aktiv) — [Quelle](https://huggingface.co/openai/gpt-oss-120b) | bis 500 tok/s — [Quelle](https://console.groq.com/docs/models) |
 | **GPT-OSS 20B** | Groq | 21 B (laut Modellname) | k. A. |
+| **Inkling 2 Small** | NVIDIA NIM | 594 B (17B aktiv) — [Quelle](https://huggingface.co/thinkingmachines/Inkling-2-Small) | k. A. |
+| **Laguna XS 2.1** | NVIDIA NIM | 33 B (3B aktiv) — [Quelle](https://huggingface.co/poolside/Laguna-XS-2.1) | k. A. |
 | **MiMo V2.6 Flash (Free)** | OpenCode Console | k. A. | k. A. |
+| **MiniMax M3.1 Flash** | NVIDIA NIM | 428 B (23B aktiv) — [Quelle](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | k. A. |
+| **StarCoder2 15B** | NVIDIA NIM | 16 B — [Quelle](https://huggingface.co/bigcode/starcoder2-15b) | k. A. |
+| **Step 5 Preview** | NVIDIA NIM | 600 B (27B aktiv) — [Quelle](https://huggingface.co/stepfun-ai/Step-5-Preview) | k. A. |
 
 ### Reasoning
 
 | Modell | Anbieter | Parameter | tok/s |
 |---|---|---|---|
 | **Big Pickle** | OpenCode Console | k. A. | k. A. |
+| **Cosmos Reason2 8B** | NVIDIA NIM | 8 B (laut Modellname) | k. A. |
 | **DeepSeek V4.1 Flash (Free)** | OpenCode Console | k. A. | k. A. |
 | **GPT-OSS 120B** | Groq | 117 B (5,1B aktiv) — [Quelle](https://huggingface.co/openai/gpt-oss-120b) | bis 500 tok/s — [Quelle](https://console.groq.com/docs/models) |
 | **GPT-OSS 20B** | Groq | 21 B (laut Modellname) | k. A. |
@@ -160,11 +166,15 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 | **Nemotron 3 Nano Omni** | NVIDIA NIM | 33 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16) | k. A. |
 | **Nemotron 3 Ultra 550B** | OpenRouter | 561 B (55B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16) | k. A. |
 | **Nemotron 3 Ultra 550B** | NVIDIA NIM | 561 B (55B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16) | k. A. |
+| **Nemotron 3.5 Bolt E4B** | NVIDIA NIM | 8 B (4B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16) | k. A. |
 | **Nemotron 3.5 Lightning** | OpenRouter | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. |
 | **Nemotron 3.5 Lightning (Free)** | OpenCode Console | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. |
+| **Nemotron 3.5 Lightning 30B A3B** | NVIDIA NIM | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. |
 | **Nemotron 3.5 Super VL** | OpenRouter | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. |
 | **Nemotron 3.5 Super VL (Free)** | OpenCode Console | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. |
+| **Nemotron 3.5 Super VL 120B A12B** | NVIDIA NIM | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. |
 | **Seaglass Alpha** | OpenCode Console | k. A. | k. A. |
+| **Step 5 Preview** | NVIDIA NIM | 600 B (27B aktiv) — [Quelle](https://huggingface.co/stepfun-ai/Step-5-Preview) | k. A. |
 | **SubQ Savant 1.4 (Free)** | OpenCode Console | k. A. | k. A. |
 | **Tinsel Alpha (Free)** | OpenCode Console | k. A. | k. A. |
 
@@ -178,25 +188,40 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 | **GPT-OSS 20B** | Groq | 21 B (laut Modellname) | k. A. |
 | **Hy4 Flash (Free)** | OpenCode Console | k. A. | k. A. |
 | **Iceman** | OpenCode Console | k. A. | k. A. |
+| **Inkling 2 Small** | NVIDIA NIM | 594 B (17B aktiv) — [Quelle](https://huggingface.co/thinkingmachines/Inkling-2-Small) | k. A. |
+| **Laguna XS 2.1** | NVIDIA NIM | 33 B (3B aktiv) — [Quelle](https://huggingface.co/poolside/Laguna-XS-2.1) | k. A. |
 | **MiMo V2.6 Flash (Free)** | OpenCode Console | k. A. | k. A. |
+| **MiniMax M3.1 Flash** | NVIDIA NIM | 428 B (23B aktiv) — [Quelle](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | k. A. |
+| **Nemotron 3.5 Bolt E4B** | NVIDIA NIM | 8 B (4B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16) | k. A. |
 | **Nemotron 3.5 Lightning** | OpenRouter | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. |
 | **Nemotron 3.5 Lightning (Free)** | OpenCode Console | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. |
+| **Nemotron 3.5 Lightning 30B A3B** | NVIDIA NIM | 32 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16) | k. A. |
+| **Step 5 Preview** | NVIDIA NIM | 600 B (27B aktiv) — [Quelle](https://huggingface.co/stepfun-ai/Step-5-Preview) | k. A. |
 | **ToolCall** | OpenRouter | k. A. | k. A. |
 
 ### Bildverstehen
 
 | Modell | Anbieter | Parameter | tok/s |
 |---|---|---|---|
+| **Cosmos Reason2 8B** | NVIDIA NIM | 8 B (laut Modellname) | k. A. |
 | **Gemini 3.5 Flash Lite** | Google AI Studio (Gemini API) | k. A. | k. A. |
 | **Gemini 3.8 Flash** | Google AI Studio (Gemini API) | k. A. | k. A. |
 | **Gemini 4 Hydrogen** | Google AI Studio (Gemini API) | k. A. | k. A. |
+| **Gemma 3 12B IT** | NVIDIA NIM | 12 B — [Quelle](https://huggingface.co/google/gemma-3-12b-it) | k. A. |
+| **Gemma 3 4B IT** | NVIDIA NIM | 4 B — [Quelle](https://huggingface.co/google/gemma-3-4b-it) | k. A. |
 | **Gemma 4 26B A4B** | OpenRouter | 26 B (4B aktiv) — [Quelle](https://huggingface.co/google/gemma-4-26B-A4B-it) | k. A. |
 | **Gemma 4 31B** | OpenRouter | 31 B — [Quelle](https://huggingface.co/google/gemma-4-31B-it) | k. A. |
+| **Inkling 2 Small** | NVIDIA NIM | 594 B (17B aktiv) — [Quelle](https://huggingface.co/thinkingmachines/Inkling-2-Small) | k. A. |
+| **Llama 3.2 NeMo Retriever 1B VLM Embed** | NVIDIA NIM | 1 B (laut Modellname) | k. A. |
+| **MiniMax M3.1 Flash** | NVIDIA NIM | 428 B (23B aktiv) — [Quelle](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | k. A. |
 | **Nemotron 3 Nano Omni** | OpenRouter | 33 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16) | k. A. |
 | **Nemotron 3 Nano Omni** | NVIDIA NIM | 33 B (3B aktiv) — [Quelle](https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16) | k. A. |
 | **Nemotron 3.5 Super VL** | OpenRouter | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. |
 | **Nemotron 3.5 Super VL (Free)** | OpenCode Console | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. |
+| **Nemotron 3.5 Super VL 120B A12B** | NVIDIA NIM | 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16) | k. A. |
+| **NVCLIP** | NVIDIA NIM | k. A. | k. A. |
 | **Particle 1** | OpenRouter | k. A. | k. A. |
+| **Step 5 Preview** | NVIDIA NIM | 600 B (27B aktiv) — [Quelle](https://huggingface.co/stepfun-ai/Step-5-Preview) | k. A. |
 
 ### Audio
 
@@ -226,8 +251,15 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 
 | Modell | Anbieter | Parameter | tok/s |
 |---|---|---|---|
+| **Arctic Embed L** | NVIDIA NIM | 334 M — [Quelle](https://huggingface.co/Snowflake/snowflake-arctic-embed-l) | k. A. |
 | **Gemini Embedding** | Google AI Studio (Gemini API) | k. A. | k. A. |
+| **Llama 3.2 NeMo Retriever 1B VLM Embed** | NVIDIA NIM | 1 B (laut Modellname) | k. A. |
+| **Llama 3.2 NV EmbedQA 1B** | NVIDIA NIM | 1 B (laut Modellname) | k. A. |
+| **Nemotron 3.5 Embed 1B** | NVIDIA NIM | 1 B (laut Modellname) | k. A. |
+| **Nemotron 3.5 Embed 8B** | NVIDIA NIM | 8 B (laut Modellname) | k. A. |
 | **NV EmbedQA** | NVIDIA NIM | k. A. | k. A. |
+| **NV EmbedQA Mistral 7B v2** | NVIDIA NIM | 7 B (laut Modellname) | k. A. |
+| **NVCLIP** | NVIDIA NIM | k. A. | k. A. |
 
 ## Steckbriefe
 
@@ -237,6 +269,13 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Fähigkeiten:** Reasoning, Tools
 - **Besonderheit:** Während der Gratis-Phase dürfen die Prompts laut OpenCode zum Modelltraining genutzt werden.
 - **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
+
+### Cosmos Reason2 8B — NVIDIA NIM
+
+- **Firma:** NVIDIA
+- **Parameter:** 8 B (laut Modellname)
+- **Fähigkeiten:** Reasoning, Bildverstehen
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
 
 ### DeepSeek V4.1 Flash (Free) — OpenCode Console
 
@@ -302,6 +341,20 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Fähigkeiten:** Embeddings
 - **Zugang:** Gemini API (Google-Konto) — je Modell, nicht mehr statisch publiziert — AI Studio zeigt die aktuellen Limits; publiziert sind z. B. Gemini Decision 1: 200 RPM / 10.000 RPD ([Anbieter-Quelle](https://ai.google.dev/gemini-api/docs/pricing))
 
+### Gemma 3 12B IT — NVIDIA NIM
+
+- **Firma:** Google
+- **Parameter:** 12 B — [Quelle](https://huggingface.co/google/gemma-3-12b-it)
+- **Fähigkeiten:** Bildverstehen
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
+
+### Gemma 3 4B IT — NVIDIA NIM
+
+- **Firma:** Google
+- **Parameter:** 4 B — [Quelle](https://huggingface.co/google/gemma-3-4b-it)
+- **Fähigkeiten:** Bildverstehen
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
+
 ### Gemma 4 26B A4B — OpenRouter
 
 - **Firma:** Google
@@ -349,6 +402,13 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Besonderheit:** Während der Gratis-Phase dürfen die Prompts zum Training genutzt werden.
 - **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
 
+### Inkling 2 Small — NVIDIA NIM
+
+- **Firma:** Thinking Machines Lab
+- **Parameter:** 594 B (17B aktiv) — [Quelle](https://huggingface.co/thinkingmachines/Inkling-2-Small)
+- **Fähigkeiten:** Coding, Tools, Bildverstehen
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
+
 ### Jev 1.13 (Free) — OpenCode Console
 
 - **Firma:** TypeSafe AI
@@ -360,11 +420,24 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Firma:** Moonshot AI
 - **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
 
+### Laguna XS 2.1 — NVIDIA NIM
+
+- **Firma:** Poolside
+- **Parameter:** 33 B (3B aktiv) — [Quelle](https://huggingface.co/poolside/Laguna-XS-2.1)
+- **Fähigkeiten:** Coding, Tools
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
+
 ### LFM 3 1.7B — OpenRouter
 
 - **Firma:** Liquid AI
 - **Parameter:** 2 B — [Quelle](https://huggingface.co/LiquidAI/LFM3-1.7B)
 - **Zugang:** OpenAI-kompatible API — 20 Anfragen/Minute; 50 Anfragen/Tag unter 10 gekauften Credits, sonst 1000/Tag ([Anbieter-Quelle](https://openrouter.ai/docs/api-reference/limits))
+
+### Llama 3.1 Nemotron Safety Guard 8B v3 — NVIDIA NIM
+
+- **Firma:** NVIDIA
+- **Parameter:** 8 B — [Quelle](https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3)
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
 
 ### Lyria 3 Clip (Preview) — OpenRouter
 
@@ -386,6 +459,13 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Fähigkeiten:** Coding, Reasoning, Tools
 - **Besonderheit:** Befristetes Gratis-Angebot zum Feedback sammeln.
 - **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
+
+### MiniMax M3.1 Flash — NVIDIA NIM
+
+- **Firma:** MiniMax
+- **Parameter:** 428 B (23B aktiv) — [Quelle](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)
+- **Fähigkeiten:** Coding, Tools, Bildverstehen
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
 
 ### Mistral Large 4 — NVIDIA NIM
 
@@ -421,6 +501,19 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Fähigkeiten:** Reasoning
 - **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
 
+### Nemotron 3.5 Bolt E4B — NVIDIA NIM
+
+- **Firma:** NVIDIA
+- **Parameter:** 8 B (4B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16)
+- **Fähigkeiten:** Reasoning, Tools
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
+
+### Nemotron 3.5 Content Safety — NVIDIA NIM
+
+- **Firma:** NVIDIA
+- **Parameter:** 4 B — [Quelle](https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety)
+- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
+
 ### Nemotron 3.5 Lightning — OpenRouter
 
 - **Firma:** NVIDIA
@@ -436,77 +529,21 @@ Zugang ohne Bezahlschritt ist hier mit Quelle belegt.
 - **Besonderheit:** NVIDIA-Trial-Bedingungen: Nutzung wird protokolliert, keine personenbezogenen Daten.
 - **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
 
-### Nemotron 3.5 Super VL — OpenRouter
-
-- **Firma:** NVIDIA
-- **Parameter:** 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16)
-- **Fähigkeiten:** Reasoning, Bildverstehen
-- **Zugang:** OpenAI-kompatible API — 20 Anfragen/Minute; 50 Anfragen/Tag unter 10 gekauften Credits, sonst 1000/Tag ([Anbieter-Quelle](https://openrouter.ai/docs/api-reference/limits))
-
-### Nemotron 3.5 Super VL (Free) — OpenCode Console
-
-- **Firma:** NVIDIA
-- **Parameter:** 124 B (12B aktiv) — [Quelle](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16)
-- **Fähigkeiten:** Reasoning, Bildverstehen
-- **Besonderheit:** NVIDIA-Trial-Bedingungen: Nutzung wird protokolliert.
-- **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
-
-### NV EmbedQA — NVIDIA NIM
-
-- **Firma:** NVIDIA
-- **Fähigkeiten:** Embeddings
-- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
-
-### Particle 1 — OpenRouter
-
-- **Firma:** Particle AI
-- **Fähigkeiten:** Bildverstehen
-- **Zugang:** OpenAI-kompatible API — 20 Anfragen/Minute; 50 Anfragen/Tag unter 10 gekauften Credits, sonst 1000/Tag ([Anbieter-Quelle](https://openrouter.ai/docs/api-reference/limits))
-
-### Qwen3.8 27B — Groq
-
-- **Firma:** Alibaba (Qwen)
-- **Parameter:** 27 B (laut Modellname)
-- **Besonderheit:** Laut Groq als Preview geführt.
-- **Zugang:** OpenAI-kompatible API — je Modell, z. B. gpt-oss-120b: 30 RPM, 1.000 Anfragen/Tag, 8K TPM, 200K TPD; Whisper: 20 RPM, 7.200 Audio-Sekunden/Tag ([Anbieter-Quelle](https://console.groq.com/docs/rate-limits))
-
-### Riva Translate — NVIDIA NIM
-
-- **Firma:** NVIDIA
-- **Parameter:** 4 B (laut Modellname)
-- **Zugang:** OpenAI-kompatible API — Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert ([Anbieter-Quelle](https://docs.api.nvidia.com/nim/))
-
-### Seaglass Alpha — OpenCode Console
-
-- **Firma:** unbekannt (Stealth-Lab)
-- **Fähigkeiten:** Reasoning
-- **Besonderheit:** Während der Gratis-Phase dürfen die Prompts zum Training genutzt werden.
-- **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
-
-### SubQ Savant 1.4 (Free) — OpenCode Console
-
-- **Firma:** Subquadratic
-- **Fähigkeiten:** Reasoning
-- **Besonderheit:** Kein Training, aber Anfragen werden gespeichert und können zur Missbrauchsprüfung angesehen werden; eigenes Tageslimit.
-- **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
-
-### Tinsel Alpha (Free) — OpenCode Console
-
-- **Firma:** unbekannt (Stealth-Lab)
-- **Fähigkeiten:** Reasoning
-- **Besonderheit:** Keine Trainingsnutzung, aber 30 Tage Speicherung der Anfragen; nur in manchen Regionen.
-- **Zugang:** nur im OpenCode-Client — je Modell unterschiedlich ([Anbieter-Quelle](https://opencode.ai/docs/zen/))
-
 ## Was Nutzer berichten
 
 Kurzfassung aus Foren und Issue-Trackern, immer mit Link. „belegt“ heißt mit nachvollziehbarem Aufbau, „Bericht“ ist eine einzelne Erfahrung.
 
 ### OpenRouter
 
+-  **Problem:** In einem Produktionstest antworteten beide OpenRouter-Gratisvarianten von Gemma 4 (31B und 26B A4B) mit HTTP 429; der geplante Ausweichpfad fiel damit komplett aus. — 2026-11-26, [Quelle](https://github.com/OverlorDDD/jyotish-studio/issues/223) (hoch)
+-  Ein Nutzer lässt drei Agenten parallel laufen (Grok, OpenRouter-Gratismodelle, Z.AI) und rechnet bei den Gratis-Modellen selbst mit schwachen Ergebnissen. — 2026-11-22, [Quelle](https://news.ycombinator.com/item?id=50605496) (niedrig)
+-  Auf OpenRouter laufen die Gratis-Anfragen dieses Nutzers überwiegend auf Nemotron-Modellen: brauchbare Verfügbarkeit, deutlich weniger Ratenlimits als bei den Gemma-Gratisvarianten. — 2026-11-05, [Quelle](https://news.ycombinator.com/item?id=50374270) (mittel)
+-  Gratis-Modelle von OpenRouter dienen hier nur als Lückenfüller für kleine Nebenaufgaben; die Hauptarbeit läuft auf bezahlten und lokalen Modellen. — 2026-11-05, [Quelle](https://news.ycombinator.com/item?id=50376410) (mittel)
 -  Nutzer nutzt inzwischen nur noch Gratis-Modelle: OpenCode und OpenRouter bieten zeitweise freie Modelle an. — 2026-10-24, [Quelle](https://news.ycombinator.com/item?id=50220620) (mittel)
 
 ### NVIDIA NIM
 
+-  **Problem:** Bei NVIDIA NIM scheitert deepseek-v4.1-flash mit HTTP 400, wenn der Client den Parameter enable_thinking mitschickt; andere NIM-Modelle wie Step 5 Preview und GLM 5.3 Flash laufen mit derselben Einstellung. — 2026-11-11, [Quelle](https://github.com/yetone/magpie/issues/6132) (mittel)
 -  Nutzer-Konfiguration für freie Nutzung: NVIDIA NIM, OpenCode Zen (jetzt Console) und Google Free Models, daneben lokal ein kleines quantisiertes Modell. — 2026-11-05, [Quelle](https://news.ycombinator.com/item?id=50376145) (mittel)
 
 ### OpenCode Console

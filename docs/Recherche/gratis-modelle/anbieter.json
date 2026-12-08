@@ -55,7 +55,7 @@
       "art": ["kontingent"],
       "grund": "",
       "quelle_modelle": "nvidia",
-      "was_gratis": "Trial-Katalog (Nemotron, Gemma, Kimi, Mistral Large u. a.) mit Start-Credits",
+      "was_gratis": "Trial-Katalog mit Chat-, Coding-, Embedding- und Safety-Modellen (Nemotron, Gemma, Kimi, Mistral Large, Step 5, Laguna u. a.)",
       "zugang": {
         "konto": "ja",
         "karte": "unbekannt",

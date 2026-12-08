@@ -1308,6 +1308,785 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::~recursive/flint-latest:free",
+      "anbieter": "openrouter",
+      "modell_id": "~recursive/flint-latest:free",
+      "name": "Flint Latest (Alias)",
+      "firma": "Recursive",
+      "art": "alias",
+      "kontext": 262144,
+      "parameter": "",
+      "parameter_quelle": "",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Rollierender Alias: zeigt immer auf das jeweils neueste Modell der Flint-Familie von Recursive. Der Name bleibt, das Modell dahinter kann wechseln.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::openrouter/free",
+      "anbieter": "openrouter",
+      "modell_id": "openrouter/free",
+      "name": "Free Models Router",
+      "firma": "OpenRouter",
+      "art": "alias",
+      "kontext": 200000,
+      "parameter": "",
+      "parameter_quelle": "",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Kein eigenes Modell: OpenRouter wählt bei jeder Anfrage zufällig ein gerade verfügbares Gratis-Modell aus und filtert vorher nach Fähigkeiten. Praktisch für Tests, aber du weißt nie, welches Modell geantwortet hat.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::bigcode/starcoder2-15b",
+      "anbieter": "nvidia",
+      "modell_id": "bigcode/starcoder2-15b",
+      "name": "StarCoder2 15B",
+      "firma": "BigCode",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "16 B",
+      "parameter_quelle": "https://huggingface.co/bigcode/starcoder2-15b",
+      "faehigkeiten": [
+        "coding"
+      ],
+      "coding_quelle": "https://huggingface.co/bigcode/starcoder2-15b",
+      "beschreibung": "Offenes Code-Modell von BigCode, trainiert auf über 600 Programmiersprachen aus The Stack v2. Eher etwas für Vervollständigung als für lange Agenten-Läufe.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::google/gemma-3-12b-it",
+      "anbieter": "nvidia",
+      "modell_id": "google/gemma-3-12b-it",
+      "name": "Gemma 3 12B IT",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "12 B",
+      "parameter_quelle": "https://huggingface.co/google/gemma-3-12b-it",
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Googles offenes Gemma-3-Modell in der 12-Mrd.-Variante: versteht Text und Bilder und antwortet im Chat-Format.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::google/gemma-3-4b-it",
+      "anbieter": "nvidia",
+      "modell_id": "google/gemma-3-4b-it",
+      "name": "Gemma 3 4B IT",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "4 B",
+      "parameter_quelle": "https://huggingface.co/google/gemma-3-4b-it",
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Die kleine Gemma-3-Variante mit 4 Mrd. Parametern; schnell, text- und bildfähig, gut für einfache Aufgaben.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::minimaxai/minimax-m3.1-flash",
+      "anbieter": "nvidia",
+      "modell_id": "minimaxai/minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "firma": "MiniMax",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "428 B (23B aktiv)",
+      "parameter_quelle": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "faehigkeiten": [
+        "coding",
+        "tools",
+        "vision"
+      ],
+      "coding_quelle": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "beschreibung": "Multimodales MoE-Modell (428 Mrd. Parameter, 23 Mrd. aktiv) für Coding, Agenten-Aufgaben und Computer-Use; nimmt Text, Bilder und Video auf, Kontext bis eine Million Token.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3.5-bolt-e4b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3.5-bolt-e4b",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "8 B (4B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Kompaktes Sprachmodell für Sprach- und Geräte-Assistenten, auf Gemma-4-E4B aufgebaut. Denk-Modus und Tool-Nutzung werden über das Chat-Template gesteuert.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3.5-lightning-30b-a3b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "name": "Nemotron 3.5 Lightning 30B A3B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "32 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "name": "Nemotron 3.5 Super VL 120B A12B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "124 B (12B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/cosmos-reason2-8b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/cosmos-reason2-8b",
+      "name": "Cosmos Reason2 8B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "8 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "reasoning",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Reasoning-Modell aus NVIDIAs Cosmos-Reihe für physische Szenen: nimmt Bilder und Video auf und antwortet in Text.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::poolside/laguna-xs-2.1",
+      "anbieter": "nvidia",
+      "modell_id": "poolside/laguna-xs-2.1",
+      "name": "Laguna XS 2.1",
+      "firma": "Poolside",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "33 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/poolside/Laguna-XS-2.1",
+      "faehigkeiten": [
+        "coding",
+        "tools"
+      ],
+      "coding_quelle": "https://huggingface.co/poolside/Laguna-XS-2.1",
+      "beschreibung": "Agentisches Coding-Modell von Poolside: 33 Mrd. Parameter mit 3 Mrd. aktiven, gebaut für lange Aufgaben am Terminal.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::stepfun-ai/step-5-preview",
+      "anbieter": "nvidia",
+      "modell_id": "stepfun-ai/step-5-preview",
+      "name": "Step 5 Preview",
+      "firma": "StepFun",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "600 B (27B aktiv)",
+      "parameter_quelle": "https://huggingface.co/stepfun-ai/Step-5-Preview",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools",
+        "vision"
+      ],
+      "coding_quelle": "https://huggingface.co/stepfun-ai/Step-5-Preview",
+      "beschreibung": "StepFuns Flaggschiff für agentische Arbeit: 600 Mrd. Parameter (27 Mrd. aktiv), eine Million Token Kontext, versteht Text, Bilder und Video und arbeitet repositoryweit.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::thinkingmachines/inkling-2-small",
+      "anbieter": "nvidia",
+      "modell_id": "thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "firma": "Thinking Machines Lab",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "594 B (17B aktiv)",
+      "parameter_quelle": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+      "faehigkeiten": [
+        "coding",
+        "tools",
+        "vision"
+      ],
+      "coding_quelle": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+      "beschreibung": "Allgemeines multimodales MoE-Modell von Thinking Machines: 594 Mrd. Parameter (17 Mrd. aktiv), nimmt Text und Bilder, gedacht auch für Coding-Assistenten und Tool-Nutzung.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "name": "Llama 3.1 Nemotron Safety Guard 8B v3",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "8 B",
+      "parameter_quelle": "https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Safety-Modell, das Prompts und Antworten als sicher oder unsicher einstuft und bei Verstößen die Kategorien nennt; Deutsch gehört zu den unterstützten Sprachen.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3.5-content-safety",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3.5-content-safety",
+      "name": "Nemotron 3.5 Content Safety",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "4 B",
+      "parameter_quelle": "https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Moderationsmodell auf Gemma-3-4B-Basis: prüft Eingaben und Antworten, optional gegen eine eigene Sicherheitsrichtlinie, und liefert Labels statt Fließtext.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "name": "Llama 3.1 NemoGuard 8B Topic Control",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "8 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::perplexity-ai/pplx-decider-v1.3",
+      "anbieter": "nvidia",
+      "modell_id": "perplexity-ai/pplx-decider-v1.3",
+      "name": "PPLX Decider v1.3",
+      "firma": "Perplexity",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "27 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Multimodales Klassifikationsmodell (Basis Qwen3.8-27B) für Entscheidungen; kann zusätzlich Textstellen mit Position und Konfidenz ausgeben. Kein Chat-Modell.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/ai-synthetic-video-detector",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/ai-synthetic-video-detector",
+      "name": "AI Synthetic Video Detector",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "",
+      "parameter_quelle": "",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/ising-calibration-1.5-31b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/ising-calibration-1.5-31b",
+      "name": "Ising Calibration 1.5 31B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "31 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::fastino/gliner2-pii",
+      "anbieter": "nvidia",
+      "modell_id": "fastino/gliner2-pii",
+      "name": "GLiNER2 PII",
+      "firma": "Fastino",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "",
+      "parameter_quelle": "",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3.5-embed-1b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3.5-embed-1b",
+      "name": "Nemotron 3.5 Embed 1B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "1 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3.5-embed-8b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3.5-embed-8b",
+      "name": "Nemotron 3.5 Embed 8B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "8 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/llama-3.2-nv-embedqa-1b-v1",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/llama-3.2-nv-embedqa-1b-v1",
+      "name": "Llama 3.2 NV EmbedQA 1B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "1 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
+      "name": "Llama 3.2 NeMo Retriever 1B VLM Embed",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "1 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "embeddings",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nv-embedqa-mistral-7b-v2",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nv-embedqa-mistral-7b-v2",
+      "name": "NV EmbedQA Mistral 7B v2",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "7 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nvclip",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nvclip",
+      "name": "NVCLIP",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "",
+      "parameter_quelle": "",
+      "faehigkeiten": [
+        "embeddings",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::snowflake/arctic-embed-l",
+      "anbieter": "nvidia",
+      "modell_id": "snowflake/arctic-embed-l",
+      "name": "Arctic Embed L",
+      "firma": "Snowflake",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "334 M",
+      "parameter_quelle": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l",
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
     }
   ]
 }
