@@ -22,7 +22,7 @@ const isUrl = (s) => /^https:\/\//.test(String(s ?? ''))
 const statusWerte = ['geprueft', 'gelistet', 'ausgeschlossen']
 const nutzungsWerte = ['training', 'protokollierung', 'keine', 'unbekannt']
 const artenWerte = ['sku', 'kontingent']
-const modellQuellen = ['openrouter', 'opencode', 'nvidia', 'kuratiert']
+const modellQuellen = ['openrouter', 'opencode', 'nvidia', 'kuratiert', 'keine']
 
 let anbieter = null
 try {

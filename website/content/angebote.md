@@ -172,4 +172,4 @@ selbst nach — die Angaben hier sind Momentaufnahmen mit Datum.
 
 ---
 
-Zurück zur [Startseite](#/) · [Status](status.md) · [Milestones](milestones.md)
+Zurück zur [Startseite](#/) · [Status](status.md) · [Milestones](milestones.md) · [Gratis-Modelle](gratis-modelle.md)

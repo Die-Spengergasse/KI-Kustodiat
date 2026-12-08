@@ -23,6 +23,7 @@ const LIVE_MAIN_LINKS = [
   '/status',
   '/milestones',
   '/angebote',
+  '/gratis-modelle',
   '/faq',
   // Diskussion
   'https://github.com/Die-Spengergasse/KI-Kustodiat/discussions',

@@ -93,6 +93,7 @@ const PAGES = [
       'Startseite',
       'Status',
       'Milestones',
+      'Gratis-Modelle',
     ],
   },
   {
@@ -209,7 +210,8 @@ test.describe('markdown pages at real paths', () => {
       }
 
       // The old hash router is gone: no `.md` targets and no `#/…` links left.
-      await expect(page.locator('a[href$=".md"]')).toHaveCount(0)
+      // External URLs may legitimately end in `.md` (OpenRouter docs, #67).
+      await expect(page.locator('a[href$=".md"]:not([href^="http"])')).toHaveCount(0)
       const hrefs = await page
         .locator('main a')
         .evaluateAll((links) => links.map((link) => link.getAttribute('href') ?? ''))

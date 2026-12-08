@@ -1,0 +1,1313 @@
+{
+  "version": 1,
+  "leitung": {
+    "womit_anfangen": [
+      "Coding im eigenen Editor: OpenCode Console — die Free-Modelle laufen nur im OpenCode-Client, die Anmeldung genügt.",
+      "Eigene Skripte und Werkzeuge: OpenRouter mit einem :free-Modell — OpenAI-kompatibel, 50 Anfragen pro Tag ohne Guthaben.",
+      "Sprache zu Text: Whisper large-v3 bei Groq im Free Plan (2.000 Audio-Sekunden pro Tag).",
+      "Besonders großer Kontext: Nemotron 3.5 Lightning bei OpenRouter mit einer Million Token.",
+      "Im Browser ohne Einrichtung: Google AI Studio — Free Tier mit Chat, Sprachausgabe, Spracherkennung und Embeddings; die Gratis-Inhalte dürfen zum Produkttraining genutzt werden."
+    ]
+  },
+  "modelle": [
+    {
+      "schluessel": "openrouter::nvidia/nemotron-3-ultra-550b-a55b:free",
+      "anbieter": "openrouter",
+      "modell_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "Nemotron 3 Ultra 550B",
+      "firma": "NVIDIA",
+      "art": "sku",
+      "kontext": 1000000,
+      "parameter": "561 B (55B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "faehigkeiten": [
+        "reasoning"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Das größte Gratis-Modell der Liste: NVIDIA Nemotron 3 Ultra mit 561 Mrd. Parametern (55 Mrd. aktiv) und einer Million Token Kontext. Offene Gewichte.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Offen gewichtet; über OpenRouter als Gratis-Variante nutzbar.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::nvidia/nemotron-3.5-super-vl:free",
+      "anbieter": "openrouter",
+      "modell_id": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "Nemotron 3.5 Super VL",
+      "firma": "NVIDIA",
+      "art": "sku",
+      "kontext": 1000000,
+      "parameter": "124 B (12B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Vision-Language-Reasoning-Modell: versteht Text, Bilder und Video zusammen mit einer Million Token Kontext.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::nvidia/nemotron-3.5-lightning:free",
+      "anbieter": "openrouter",
+      "modell_id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "Nemotron 3.5 Lightning",
+      "firma": "NVIDIA",
+      "art": "sku",
+      "kontext": 1000000,
+      "parameter": "32 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Schnelles MoE-Modell (3 Mrd. aktive Parameter) für Agent-Aufgaben, mit einer Million Token Kontext.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "anbieter": "openrouter",
+      "modell_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "Nemotron 3 Nano Omni",
+      "firma": "NVIDIA",
+      "art": "sku",
+      "kontext": 256000,
+      "parameter": "33 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "audio",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Omni-Modell: versteht neben Text auch Audio, Bilder und Video als Eingabe.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::google/gemma-4-31b-it:free",
+      "anbieter": "openrouter",
+      "modell_id": "google/gemma-4-31b-it:free",
+      "name": "Gemma 4 31B",
+      "firma": "Google",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "31 B",
+      "parameter_quelle": "https://huggingface.co/google/gemma-4-31B-it",
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Gewichtet offenes Google-Modell der Gemma-4-Familie; versteht Text, Bilder und Video als Eingabe.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::google/gemma-4-26b-a4b-it:free",
+      "anbieter": "openrouter",
+      "modell_id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Gemma 4 26B A4B",
+      "firma": "Google",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "26 B (4B aktiv)",
+      "parameter_quelle": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Die MoE-Variante der Gemma-4-Familie mit 4 Mrd. aktiven Parametern.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::recursive/flint-v1.1:free",
+      "anbieter": "openrouter",
+      "modell_id": "recursive/flint-v1.1:free",
+      "name": "Flint v1.1",
+      "firma": "Recursive",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "40 B",
+      "parameter_quelle": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Offen gewichtetes MoE-Modell von Recursive, gratis über OpenRouter.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::liquid/lfm-3-1.7b:free",
+      "anbieter": "openrouter",
+      "modell_id": "liquid/lfm-3-1.7b:free",
+      "name": "LFM 3 1.7B",
+      "firma": "Liquid AI",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "2 B",
+      "parameter_quelle": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Sehr kleines Modell (1,7 Mrd. Parameter) von Liquid AI — für erste API-Versuche ohne Kontingent-Sorgen.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::scaledown/toolcall:free",
+      "anbieter": "openrouter",
+      "modell_id": "scaledown/toolcall:free",
+      "name": "ToolCall",
+      "firma": "ScaleDown",
+      "art": "sku",
+      "kontext": 1000000,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Auf Function Calling spezialisiertes Gratis-Modell mit einer Million Token Kontext.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::particle-ai/particle-1:free",
+      "anbieter": "openrouter",
+      "modell_id": "particle-ai/particle-1:free",
+      "name": "Particle 1",
+      "firma": "Particle AI",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Multimodales Gratis-Modell mit einer Million Token Kontext; offene Gewichte nicht veröffentlicht.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::stealth/tinsel-alpha",
+      "anbieter": "openrouter",
+      "modell_id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha (Stealth)",
+      "firma": "unbekannt (Stealth-Lab)",
+      "art": "vorschau",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Stealth-Preview eines unerwähnten Labs — genau solche Modelle sind der Grund, warum größere Labs ihre künftigen Flaggschiffe gratis testen lassen. Läuft zum Stichtag ab.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Befristet: läuft laut OpenRouter am 2026-12-08 ab.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::google/lyria-3-pro-preview",
+      "anbieter": "openrouter",
+      "modell_id": "google/lyria-3-pro-preview",
+      "name": "Lyria 3 Pro (Preview)",
+      "firma": "Google",
+      "art": "vorschau",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "audio"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Googles Musikgenerierungs-Modell als Preview — erzeugt Audio statt Text.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Preview ohne dokumentiertes Ablaufdatum.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::google/lyria-3-clip-preview",
+      "anbieter": "openrouter",
+      "modell_id": "google/lyria-3-clip-preview",
+      "name": "Lyria 3 Clip (Preview)",
+      "firma": "Google",
+      "art": "vorschau",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "audio"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Googles Musikgenerierung in der Clip-Variante als Preview — erzeugt Audio statt Text.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Preview ohne dokumentiertes Ablaufdatum.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::big-pickle",
+      "anbieter": "opencode",
+      "modell_id": "big-pickle",
+      "name": "Big Pickle",
+      "firma": "unbekannt (Stealth-Lab)",
+      "art": "sku",
+      "kontext": 200000,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Reasoning-Stealthmodell mit Tool-Nutzung; läuft nur im OpenCode-Client.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Während der Gratis-Phase dürfen die Prompts laut OpenCode zum Modelltraining genutzt werden.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::deepseek-v4.1-flash-free",
+      "anbieter": "opencode",
+      "modell_id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash (Free)",
+      "firma": "DeepSeek",
+      "art": "sku",
+      "kontext": 200000,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "https://opencode.ai/docs/zen/",
+      "beschreibung": "Free-Variante von DeepSeek V4.1 Flash; das Anbieter-Update vom 17.10. verbessert laut OpenCode Reasoning, Coding und Agent-Nutzung. Zero-Retention ohne Trainingsnutzung.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Befristetes Gratis-Angebot; Anbieter folgt einer Zero-Retention-Policy.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::mimo-v2.6-flash-free",
+      "anbieter": "opencode",
+      "modell_id": "mimo-v2.6-flash-free",
+      "name": "MiMo V2.6 Flash (Free)",
+      "firma": "unbekannt",
+      "art": "sku",
+      "kontext": 200000,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "https://opencode.ai/docs/zen/",
+      "beschreibung": "Laut OpenCode ein Flash-Modell für multimodale Coding-Agents und Langkontext-Automatisierung.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Befristetes Gratis-Angebot zum Feedback sammeln.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::nemotron-3.5-lightning-free",
+      "anbieter": "opencode",
+      "modell_id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning (Free)",
+      "firma": "NVIDIA",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "32 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Dieselbe Nemotron-Familie wie bei OpenRouter, hier über die NVIDIA-Gratis-Endpunkte in OpenCode.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "NVIDIA-Trial-Bedingungen: Nutzung wird protokolliert, keine personenbezogenen Daten.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "protokollierung",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::nemotron-3.5-super-vl-free",
+      "anbieter": "opencode",
+      "modell_id": "nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3.5 Super VL (Free)",
+      "firma": "NVIDIA",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": "124 B (12B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Vision-Language-Variante der Nemotron-3.5-Familie in OpenCode.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "NVIDIA-Trial-Bedingungen: Nutzung wird protokolliert.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "protokollierung",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::seaglass-alpha-free",
+      "anbieter": "opencode",
+      "modell_id": "seaglass-alpha-free",
+      "name": "Seaglass Alpha",
+      "firma": "unbekannt (Stealth-Lab)",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "reasoning"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Stealth-Reasoning-Modell mit einer Million Token Kontext.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Während der Gratis-Phase dürfen die Prompts zum Training genutzt werden.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::iceman-free",
+      "anbieter": "opencode",
+      "modell_id": "iceman-free",
+      "name": "Iceman",
+      "firma": "unbekannt (Stealth-Lab)",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Stealth-Reasoning-Modell mit Tool-Nutzung.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Während der Gratis-Phase dürfen die Prompts zum Training genutzt werden.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::tinsel-alpha-free",
+      "anbieter": "opencode",
+      "modell_id": "tinsel-alpha-free",
+      "name": "Tinsel Alpha (Free)",
+      "firma": "unbekannt (Stealth-Lab)",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "reasoning"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Stealth-Reasoning-Modell; laut OpenCode nur in bestimmten Regionen verfügbar.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Keine Trainingsnutzung, aber 30 Tage Speicherung der Anfragen; nur in manchen Regionen.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "protokollierung",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::flint-40b-free",
+      "anbieter": "opencode",
+      "modell_id": "flint-40b-free",
+      "name": "Flint 40B (Free)",
+      "firma": "unbekannt",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "40 B (2,5B aktiv)",
+      "parameter_quelle": "https://opencode.ai/docs/zen/",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Offen gewichtetes MoE-Modell mit rund 2,5 Mrd. aktiven Parametern.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Während der Gratis-Phase können die Prompts zum Training genutzt werden; 30 Tage Speicherung.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::hy4-flash-free",
+      "anbieter": "opencode",
+      "modell_id": "hy4-flash-free",
+      "name": "Hy4 Flash (Free)",
+      "firma": "Tencent",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Laut OpenCode Tencents günstigere Hy4-Stufe für Alltags- und Produktivitätsaufgaben, mit Bilderzeugung.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Befristetes Gratis-Angebot; Zero-Retention laut OpenCode.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::subq-savant-1.4-free",
+      "anbieter": "opencode",
+      "modell_id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 (Free)",
+      "firma": "Subquadratic",
+      "art": "sku",
+      "kontext": 4194304,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "reasoning"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Langkontext-Reasoning-Modell, das laut OpenCode bis zu 4 Millionen Token in einem Request liest — der größte Kontext der ganzen Seite.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Kein Training, aber Anfragen werden gespeichert und können zur Missbrauchsprüfung angesehen werden; eigenes Tageslimit.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "protokollierung",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::jev-1.13-free",
+      "anbieter": "opencode",
+      "modell_id": "jev-1.13-free",
+      "name": "Jev 1.13 (Free)",
+      "firma": "TypeSafe AI",
+      "art": "sku",
+      "kontext": 64000,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Andere Kategorie: Jev beantwortet getypte Fragen (Ja/Nein, Auswahl, Rubrik) mit Wahrscheinlichkeiten statt Freitext — für strukturierte Entscheidungen in Programmen.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Befristetes Gratis-Angebot; eigener System-One-Endpoint.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3-ultra-550b-a55b",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra 550B",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "561 B (55B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "faehigkeiten": [
+        "reasoning"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Das Flaggschiff des NVIDIA-Trial-Katalogs.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::moonshotai/kimi-k3.1-pro",
+      "anbieter": "nvidia",
+      "modell_id": "moonshotai/kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "firma": "Moonshot AI",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Moonshots K3.1 Pro im NVIDIA-Trial-Katalog.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::mistralai/mistral-large-4-1t-a52b",
+      "anbieter": "nvidia",
+      "modell_id": "mistralai/mistral-large-4-1t-a52b",
+      "name": "Mistral Large 4",
+      "firma": "Mistral AI (EU/FR)",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Mistral Larges 4 als 1T-MoE im NVIDIA-Trial-Katalog.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "name": "Nemotron 3 Nano Omni",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "33 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+      "faehigkeiten": [
+        "reasoning",
+        "audio",
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Omni-Modell mit Audio-, Bild- und Video-Eingabe.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/embed-qa-4",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/embed-qa-4",
+      "name": "NV EmbedQA",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Embedding-Modell für Retrieval (RAG); im NVIDIA-Trial gratis.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::nvidia/riva-translate-4b-instruct-v2",
+      "anbieter": "nvidia",
+      "modell_id": "nvidia/riva-translate-4b-instruct-v2",
+      "name": "Riva Translate",
+      "firma": "NVIDIA",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "4 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Übersetzungsmodell aus NVIDIsas Riva-Familie.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::z-ai/glm-5.3-flash",
+      "anbieter": "nvidia",
+      "modell_id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "firma": "Z.ai",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Leichtes Modell der GLM-Familie — dieselbe Modellfamilie wie das Coding-Modell der Schul-API.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "groq::openai/gpt-oss-120b",
+      "anbieter": "groq",
+      "modell_id": "openai/gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "firma": "OpenAI",
+      "art": "kontingent",
+      "kontext": 131072,
+      "parameter": "117 B (5,1B aktiv)",
+      "parameter_quelle": "https://huggingface.co/openai/gpt-oss-120b",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "https://console.groq.com/docs/coding-with-groq",
+      "beschreibung": "OpenAI offenes MoE-Modell im Groq-Free-Plan (1.000 Anfragen/Tag); Groq stellt es als Coding-fähig für Agents vor.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "bis 500 tok/s",
+        "quelle": "https://console.groq.com/docs/models"
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "groq::openai/gpt-oss-20b",
+      "anbieter": "groq",
+      "modell_id": "openai/gpt-oss-20b",
+      "name": "GPT-OSS 20B",
+      "firma": "OpenAI",
+      "art": "kontingent",
+      "kontext": 131072,
+      "parameter": "21 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "https://console.groq.com/docs/coding-with-groq",
+      "beschreibung": "Das kleine Geschwistermodell von GPT-OSS 120B, gleiche Free-Plan-Limits.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "groq::qwen/qwen3.8-27b",
+      "anbieter": "groq",
+      "modell_id": "qwen/qwen3.8-27b",
+      "name": "Qwen3.8 27B",
+      "firma": "Alibaba (Qwen)",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": "27 B",
+      "parameter_quelle": "Modellname",
+      "faehigkeiten": [],
+      "coding_quelle": "",
+      "beschreibung": "Qwen-Modell im Groq-Free-Plan (1.000 Anfragen/Tag).",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Laut Groq als Preview geführt.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "groq::whisper-large-v3",
+      "anbieter": "groq",
+      "modell_id": "whisper-large-v3",
+      "name": "Whisper large-v3",
+      "firma": "OpenAI",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "stt"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Spracherkennung im Groq-Free-Plan: 20 Anfragen/Minute, 2.000 Audio-Sekunden pro Tag (7.200/Tag laut Limits-Tabelle).",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Für Schul-Diktat gibt es die eigene Whisper-Instanz — hier als Gratis-Alternative für Experimente.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "groq::whisper-large-v3-turbo",
+      "anbieter": "groq",
+      "modell_id": "whisper-large-v3-turbo",
+      "name": "Whisper large-v3-turbo",
+      "firma": "OpenAI",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "stt"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Schnellere Whisper-Variante mit denselben Free-Plan-Audio-Limits.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-3.8-flash",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Googles Flash-Modell, im API-Free-Tier gratis; die konkreten Limits zeigt AI Studio pro Projekt (Google hat die statische Tabelle gestrichen).",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Free-Tier-Inhalte dürfen laut Google zum Produkttraining genutzt werden (⚠).",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-4-hydrogen",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Gemini-4-Stufe, die anders als Carbon/Neon/Argon im Free Tier verfügbar ist.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-3.5-flash-lite",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash Lite",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "vision"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Die kleinste Flash-Stufe im Free Tier — für einfache Aufgaben und APIs mit engem Tageskontingent.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-3.8-flash-tts",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-3.8-flash-tts",
+      "name": "Gemini 3.8 Flash TTS",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "tts"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Sprachausgabe (Text zu Sprache) im Free Tier.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-3.5-transcribe",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-3.5-transcribe",
+      "name": "Gemini 3.5 Transcribe",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "stt"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Spracherkennung im Free Tier.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-embedding-001",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-embedding-001",
+      "name": "Gemini Embedding",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "embeddings"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Embedding-Modell (Text) für Suche und RAG im Free Tier; der Nachfolger gemini-embedding-2 versteht zusätzlich Bild, Audio und Video.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "google-ai-studio::gemini-4-live",
+      "anbieter": "google-ai-studio",
+      "modell_id": "gemini-4-live",
+      "name": "Gemini 4 Live",
+      "firma": "Google",
+      "art": "kontingent",
+      "kontext": null,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "audio"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Live-API für Echtzeit-Gespräche (Sprache rein/raus) mit 65.000 Tokens pro Minute im Free Tier.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Eigene Live-API, kein gewöhnlicher Chat-Endpoint.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "aktiv"
+    }
+  ]
+}

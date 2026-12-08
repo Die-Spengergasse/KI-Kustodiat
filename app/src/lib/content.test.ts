@@ -36,7 +36,10 @@ describe('page content', () => {
   })
 
   it('only links to routes that exist', () => {
-    const internal = ALL_LINKS.filter((href) => href.endsWith('.md'))
+    // Only relative `.md` links — external URLs may legitimately end in `.md`
+    // (e.g. OpenRouter docs, #67) and are not the app's business.
+    const SCHEME = /^[a-z][a-z0-9+.-]*:/i
+    const internal = ALL_LINKS.filter((href) => href.endsWith('.md') && !SCHEME.test(href))
 
     expect(internal).not.toHaveLength(0)
     for (const href of internal) {

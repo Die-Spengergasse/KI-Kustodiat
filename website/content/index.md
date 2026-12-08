@@ -22,6 +22,7 @@ Es gibt schon ein bisschen was:
 - [Status](status.md) — was schon läuft und was noch fehlt
 - [Milestones](milestones.md) — Projektfortschritt und nächste Schritte
 - [Angebote](angebote.md) — Token-Preise, Gratis- und Bildungsangebote, Hardware
+- [Gratis-Modelle](gratis-modelle.md) — wo es kostenlose, gehostete KI-Modelle gibt
 - [FAQ](faq.md) — häufig gestellte Fragen
 
 ## Diskussion

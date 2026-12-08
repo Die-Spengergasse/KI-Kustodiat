@@ -33,7 +33,7 @@ test.describe('gratis-modelle page structure', () => {
   test('keeps link hygiene (no .md targets, no legacy hash routes)', async ({ page }) => {
     await page.goto(PATH)
 
-    await expect(page.locator('main a[href$=".md"]')).toHaveCount(0)
+    await expect(page.locator('main a[href$=".md"]:not([href^="http"])')).toHaveCount(0)
     const hrefs = await page
       .locator('main a')
       .evaluateAll((links) => links.map((link) => link.getAttribute('href') ?? ''))
@@ -55,6 +55,43 @@ test.describe('gratis-modelle page structure', () => {
     for (const href of [...new Set(internal)]) {
       const response = await request.get(href)
       expect(response.status(), href).toBe(200)
+    }
+  })
+
+  test('rendered sections appear in the fixed order (ABSCHNITTE aus render.mjs)', async ({
+    page,
+  }) => {
+    await page.goto(PATH)
+
+    const h2 = await page
+      .locator('main h2')
+      .evaluateAll((elements) => elements.map((element) => (element.textContent ?? '').trim()))
+
+    expect(h2).toEqual([
+      'Womit anfangen',
+      'Anbieter',
+      'Modelle nach Anbieter',
+      'Modelle nach Fähigkeit',
+      'Steckbriefe',
+      'Was Nutzer berichten',
+      'Was Gratis wirklich kostet',
+    ])
+  })
+
+  test('keeps every table non-empty and well-formed', async ({ page }) => {
+    await page.goto(PATH)
+
+    const tables = await page.locator('main table').evaluateAll((elements) =>
+      elements.map((table) => ({
+        zeilen: table.querySelectorAll('tr').length,
+        spalten: table.querySelector('tr')?.querySelectorAll('th,td').length ?? 0,
+      })),
+    )
+
+    expect(tables.length).toBeGreaterThan(0)
+    for (const tabelle of tables) {
+      expect(tabelle.zeilen).toBeGreaterThanOrEqual(2)
+      expect(tabelle.spalten).toBeGreaterThanOrEqual(2)
     }
   })
 })

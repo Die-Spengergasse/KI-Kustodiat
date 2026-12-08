@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "aktualisiert": "2026-12-08",
+  "anbieter": [
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "status": "geprueft",
+      "art": ["sku"],
+      "grund": "",
+      "quelle_modelle": "openrouter",
+      "was_gratis": "Gratis-Varianten (:free) bekannter offener Modelle, dazu Stealth- und Preview-Modelle zum Ausprobieren",
+      "zugang": {
+        "konto": "ja",
+        "karte": "nein",
+        "client": "OpenAI-kompatible API",
+        "anmerkung": "Ein Konto genügt; mehr Gratis-Anfragen pro Tag gibt es erst mit gekauftem Guthaben"
+      },
+      "limits": "20 Anfragen/Minute; 50 Anfragen/Tag unter 10 gekauften Credits, sonst 1000/Tag",
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://openrouter.ai/docs/guides/privacy/provider-logging.md",
+        "stand": "2026-12-08"
+      },
+      "quelle": "https://openrouter.ai/docs/api-reference/limits",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode Console",
+      "status": "geprueft",
+      "art": ["sku"],
+      "grund": "",
+      "quelle_modelle": "opencode",
+      "was_gratis": "Free-Modelle, darunter mehrere Stealth-Modelle großer Labs zum Ausprobieren",
+      "zugang": {
+        "konto": "ja",
+        "karte": "nein",
+        "client": "nur im OpenCode-Client",
+        "anmerkung": "Free-Modelle sind bewusst auf den OpenCode-Client beschränkt; bezahlte Modelle gehen aus jedem Client"
+      },
+      "limits": "je Modell unterschiedlich",
+      "datenschutz": {
+        "nutzung": "keine",
+        "quelle": "https://opencode.ai/docs/zen/",
+        "stand": "2026-12-08"
+      },
+      "quelle": "https://opencode.ai/docs/zen/",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "status": "geprueft",
+      "art": ["kontingent"],
+      "grund": "",
+      "quelle_modelle": "nvidia",
+      "was_gratis": "Trial-Katalog (Nemotron, Gemma, Kimi, Mistral Large u. a.) mit Start-Credits",
+      "zugang": {
+        "konto": "ja",
+        "karte": "unbekannt",
+        "client": "OpenAI-kompatible API",
+        "anmerkung": "Free-Tier für alle Modelle ohne Kreditkarte (build.nvidia.com/llms.txt); Nutzung gilt als Trial und wird protokolliert"
+      },
+      "limits": "Trial-Tier für alle Modelle ohne Kreditkarte; Credit-Höhe nicht offiziell publiziert",
+      "datenschutz": {
+        "nutzung": "protokollierung",
+        "quelle": "https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf",
+        "stand": "2026-12-08"
+      },
+      "quelle": "https://docs.api.nvidia.com/nim/",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "status": "geprueft",
+      "art": ["kontingent"],
+      "grund": "",
+      "quelle_modelle": "kuratiert",
+      "was_gratis": "Free Plan: GPT-OSS 120B/20B, Qwen3.8 27B, Whisper large-v3 (Spracherkennung)",
+      "zugang": {
+        "konto": "ja",
+        "karte": "unbekannt",
+        "client": "OpenAI-kompatible API",
+        "anmerkung": "Free Plan dokumentiert; ob die Anmeldung ohne Kreditkarte dauerhaft gilt, ist noch offen"
+      },
+      "limits": "je Modell, z. B. gpt-oss-120b: 30 RPM, 1.000 Anfragen/Tag, 8K TPM, 200K TPD; Whisper: 20 RPM, 7.200 Audio-Sekunden/Tag",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://console.groq.com/docs/rate-limits",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio (Gemini API)",
+      "status": "geprueft",
+      "art": ["kontingent"],
+      "grund": "",
+      "quelle_modelle": "kuratiert",
+      "was_gratis": "Free Tier: Chat, Live, TTS, Spracherkennung, Embeddings; Bildgenerierung (Nano Banana) nur im AI-Studio-UI, nicht per API",
+      "zugang": {
+        "konto": "ja",
+        "karte": "nein",
+        "client": "Gemini API (Google-Konto)",
+        "anmerkung": "Nutzungsstufe „Free“ ohne Billing; manche Projekte brauchen eine Verifikation"
+      },
+      "limits": "je Modell, nicht mehr statisch publiziert — AI Studio zeigt die aktuellen Limits; publiziert sind z. B. Gemini Decision 1: 200 RPM / 10.000 RPD",
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://ai.google.dev/gemini-api/docs/pricing",
+        "stand": "2026-12-08"
+      },
+      "quelle": "https://ai.google.dev/gemini-api/docs/pricing",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "Free-Trial-Guthaben (5 $) gibt es erst nach hinterlegter, verifizierter Zahlungsmethode — kein Zugang ohne Bezahlschritt",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "ja", "karte": "ja", "client": "OpenAI-kompatible API", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "github-models",
+      "name": "GitHub Models",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "seit 30.07.2026 komplett eingestellt — Playground, Modellkatalog und Inferenz-API sind für alle Kunden entfernt",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "ja", "karte": "unbekannt", "client": "GitHub-Konto", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://docs.github.com/en/github-models",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral (EU/FR)",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "kein Gratis-API-Plan mehr — „Free mode“ umfasst nur Vibe-Nutzung, API nur mit vorab gekauften Credits",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "ja", "karte": "unbekannt", "client": "API (EU-Anbieter)", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Inference Providers",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "Gratis-Credit für Free-Accounts entfallen — nur PRO ($2/Monat) oder Creditkauf",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "ja", "karte": "ja", "client": "HF-Konto", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://huggingface.co/docs/inference-providers/pricing",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab Duo",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "nur im bezahlten GitLab-Abo enthalten",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "ja", "karte": "ja", "client": "GitLab", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://about.gitlab.com",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "Preis 0 in Katalogen bedeutet hier Gateway-Credits/Pauschale, keinen frei zugänglichen Endpunkt",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "ja", "karte": "unbekannt", "client": "Vercel-Konto", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://vercel.com/ai-gateway",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "qvac",
+      "name": "QVAC",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "lokale Runtime/SDK ohne gehosteten API-Endpoint — lokal betriebene KI ist bewusst ausgeschlossen",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "nein", "karte": "nein", "client": "lokal", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://qvac.io",
+      "stand": "2026-12-08"
+    },
+    {
+      "id": "lmstudio",
+      "name": "LM Studio",
+      "status": "ausgeschlossen",
+      "art": [],
+      "grund": "lokaler Server (127.0.0.1) — lokal betriebene KI ist bewusst ausgeschlossen",
+      "quelle_modelle": "keine",
+      "zugang": { "konto": "nein", "karte": "nein", "client": "lokal", "anmerkung": "" },
+      "limits": "",
+      "datenschutz": { "nutzung": "unbekannt", "quelle": "", "stand": "" },
+      "quelle": "https://lmstudio.ai",
+      "stand": "2026-12-08"
+    }
+  ]
+}

@@ -153,7 +153,7 @@ export function renderSeite({ snapshot, anbieterDaten, katalog, fundstellen }) {
       const marker = schutzeintrag(m.katalog ?? {}, a)
       let fussnoteNr = null
       if (marker) {
-        const id = `${marker.nutzung}|${marker.quelle}`
+        const id = `${m.anbieter}|${marker.nutzung}|${marker.quelle}`
         if (!fussnotenIndex.has(id)) {
           fussnotenIndex.set(id, fussnoten.length + 1)
           fussnoten.push({ nr: fussnoten.length + 1, nutzung: marker.nutzung, quelle: marker.quelle, anbieter: a.name })
@@ -205,7 +205,8 @@ export function renderSeite({ snapshot, anbieterDaten, katalog, fundstellen }) {
   } else {
     for (const m of steckbriefe) {
       const k = m.katalog
-      zeilen.push(`### ${zelle(m.name)}`, '')
+      const anbieterName = nachId.get(m.anbieter)?.name ?? m.anbieter
+      zeilen.push(`### ${zelle(m.name)} — ${zelle(anbieterName)}`, '')
       if (k.firma) zeilen.push(`- **Firma:** ${zelle(k.firma)}`)
       if (m.parameter) zeilen.push(`- **Parameter:** ${parameterZelle(m)}`)
       if ((m.faehigkeiten ?? []).length > 0)

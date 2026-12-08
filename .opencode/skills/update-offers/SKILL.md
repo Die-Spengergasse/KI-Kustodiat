@@ -99,7 +99,8 @@ anderen Seiten anfassen.
      und wird bei Bedarf manuell nachgezogen.
    - einen kurzen Hinweis, dass Preise Momentaufnahmen sind und vor einer Entscheidung
      beim Anbieter zu prüfen sind.
-   - Abschlusszeile mit Querlinks: `Zurück zur [Startseite](#/) · [Status](status.md) · [Milestones](milestones.md)`.
+   - Abschlusszeile mit Querlinks: `Zurück zur [Startseite](#/) · [Status](status.md) ·
+     [Milestones](milestones.md) · [Gratis-Modelle](gratis-modelle.md)`.
    - **Nur belegte Zahlen.** Findest du etwas nicht, lasse die Zelle leer bzw. „k. A." —
      erfinde keine Preise.
    - **Ansprache: durchgehend informell (Du)** — kein „Sie/Ihre/Ihnen".
