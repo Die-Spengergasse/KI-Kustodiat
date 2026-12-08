@@ -3,7 +3,7 @@ type: Pitfalls
 title: "Pitfalls — Recherche, Markt und Preise"
 description: "Anbieter-, Preis-, Lizenz- und Datenschutz-Recherche veraltet schnell."
 tags: [ki-kustodiat, pitfalls, research-market]
-generated: { by: opencode/knowledge-persistence, at: 2026-11-07T21:13:47Z }
+generated: { by: opencode/knowledge-persistence, at: 2026-12-08T09:10:00Z }
 verified: { by: opencode/knowledge-persistence, at: 2026-11-07T21:13:47Z }
 status: stable
 ---
@@ -23,3 +23,6 @@ status: stable
 - **ChatGPT Edu-Preis unsicher**: Quellen widersprechen sich ($10/Schüler/Jahr vs. $10/Schüler/Monat). Letzteres angenommen für Berechnungen. Vor Vertrag klären.
 - **GPU-DRAM-Preisschock**: LPDDR5x-Knappheit hat DGX-Spark- und Hetzner-Preise 2025/26 steigen lassen. Temporär, aber aktuell real.
 - **Gemma-4-Kontextlängen sind Architektur-Eigenschaft**: e4b/e2b = 128K nativ; 12b/26b/31b = 256K. `PARAMETER num_ctx` über die Trainings-Grenze hinaus → Qualitätsverfall jenseits der Grenze (RoPE-Positionen ungesehen in Training) + verschwendeter KV-Cache.
+- **`models.dev` ist zur Modell-Ernte unbrauchbar — nur zur Anbieter-Entdeckung (gemessen 2026-12-08, #67)**: Dort standen für OpenCode 57 „Gratis"-Modelle, offiziell (`opencode.ai/inference/v1/models`) sind es 12; NVIDIA 31 gegenüber 32 im offiziellen Endpoint. `cost = 0` heißt „kein Preis pro Token", nicht „für alle gratis" (GitLab Duo, Vercel-Gateway-Credits und diverse „-coding-plan"/„-token-plan"-Provider sind Abo-Pauschalen; `-cn`-Varianten sind China-only). Hierarchie: offizieller Endpoint → offizielle Doku → models.dev nur als Kandidatenliste. Auch „Gratis-Kontingente" bezahlter Anbieter (Groq Free Plan, Google Free Tier) haben dort Preis > 0 und würden eine reine Preis-0-Ernte verfehlen.
+- **Foren-Zugriff von kik (gemessen 2026-12-08, #67 — Matrix in `docs/Recherche/gratis-modelle/quellen.md`)**: ✅ HN Algolia (`hn.algolia.com/api/v1`, `numericFilters` URL-kodieren), `gh api search/issues` (30 Anfragen/Minute), HF-Discussions-API. ❌ Reddit komplett (HTML = Proof-of-Work-Challenge, JSON/RSS 403/404, robots.txt `Disallow: /`; OAuth-App-Registrierung scheitert derzeit mit „Max clients have been reached"). Foren liefern Erfahrung/Probleme, aber kaum tok/s-Messungen — Anbieterangaben (z. B. Groq: 500 tok/s für gpt-oss-120b) sind die bessere Quelle für Geschwindigkeit.
+- **Free-Tier-Landschaft kippt in Monaten (belegt 2026-12-08, #67)**: GitHub Models seit 30.07.2026 komplett eingestellt; Mistral hat keinen Gratis-API-Plan mehr („Free mode" = nur Vibe); Hugging-Face-Inference-Credit für Free-Accounts entfallen; Cerebras-Free-Trial gibt es erst nach hinterlegter Zahlungsmethode. Jeder „gratis"-Status auf der Seite braucht Quelle + Stand-Datum; Wegfälle werden im `anbieter.json` mit Grund dokumentiert, nicht still gelöscht.

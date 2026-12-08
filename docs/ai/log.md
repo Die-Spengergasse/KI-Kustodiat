@@ -1,5 +1,14 @@
 # Persistence Log
 
+## 2026-12-08
+* **New**: [decisions/2026-12-08-gratis-modelle-seite-mit-ernte-und-fundstellen.md](decisions/2026-12-08-gratis-modelle-seite-mit-ernte-und-fundstellen.md) — Gratis-Modelle-Seite (#67): Ernte ohne LLM → Agent kuratiert → Renderer schreibt; Aufnahmeregel „gehostet + ohne Bezahlschritt", Fundstellen-Archiv mit `umgebung`-Trennung, Reddit nicht angebunden.
+* **Update**: [STATE.md](STATE.md), [HANDOFF.md](HANDOFF.md), [state/completed-2026.md](state/completed-2026.md) — Gratis-Modelle-Seite live (#67): Route, Pipeline, Timer Di 06:00, 6 geprüfte Anbieter / 44 Modelle; offen = Reddit-Unlock (User-Aktion) und Rest-Belege beim ersten Timer-Lauf.
+* **Update**: [pitfalls/searxng-search.md](pitfalls/searxng-search.md) — `site:`/`time_range`/Kategorie `it` unbrauchbar (#67); Kette kann still komplett ausfallen (0 Treffer bei erfolgreichem Tool-Call) — Direktabruf der Offizialseiten als Ausweichweg.
+* **Update**: [pitfalls/website-deploy-nginx.md](pitfalls/website-deploy-nginx.md) — wöchentlich generierte Seiten brauchen `linksMustContain` statt exakter Playwright-Linklisten (#67, Drift seit #62); externe `.md`-URLs in Selektoren und content.test ausschließen.
+* **Update**: [pitfalls/research-market.md](pitfalls/research-market.md) — `models.dev` nur zur Anbieter-Entdeckung (OpenCode 57 vs. 12 offiziell; Preis 0 ≠ gratis), Foren-Zugriffsmatrix von kik, Free-Tier-Kipplagen (GitHub Models eingestellt, Mistral/HF-Credit entfallen, Cerebras mit Zahlungsmethode).
+* **Update**: [index.md](index.md) — Concept-Zähler `decisions/` von 54 auf 55.
+* **Update**: [DECISIONS.md](DECISIONS.md), [decisions/index.md](decisions/index.md) — Router-Eintrag für die neue Entscheidung.
+
 ## 2026-11-20
 * **Update**: [STATE.md](STATE.md), [HANDOFF.md](HANDOFF.md), [state/completed-2026.md](state/completed-2026.md) — Admin-Guthaben-GUI live (#64, Release `20261120T131205Z`), inkl. Befund `budget_reset_at` = naive UTC.
 * **New**: [decisions/2026-11-20-admin-aufladung-additive-gutschrift.md](decisions/2026-11-20-admin-aufladung-additive-gutschrift.md) — Admin-Aufladung ist `max_budget += X` über `/user/update`, verbucht in `portal.credit_grant`, kein Spend-Reset; API unter `/api/credit`, weil nginx `/api/admin*` blockt (#64).

@@ -3,7 +3,7 @@ type: Decisions
 title: Decisions
 description: Aktive Architektur- und Technologie-Entscheidungen noch in Kraft, mit Status und Begründung.
 tags: [ki-kustodiat, decisions]
-generated: { by: opencode/knowledge-persistence, at: 2026-11-07T21:13:47Z }
+generated: { by: opencode/knowledge-persistence, at: 2026-12-08T09:10:00Z }
 verified: { by: opencode/knowledge-persistence, at: 2026-11-07T21:13:47Z }
 status: stable
 ---
@@ -68,6 +68,7 @@ Spec §10.1).
 - 2026-11-07 — [Die Wissensbasis folgt dem Open Knowledge Format (OKF) v0.2 (Issues #58, opencode-helpers#127)](decisions/2026-11-07-die-wissensbasis-folgt-dem-open-knowledge.md)
 - 2026-11-07 — [OKF-Migration progressiv „on touch", Stufe 2 (Konzept-Granularität) zurückgestellt (Issues #58, opencode-helpers#127)](decisions/2026-11-07-okf-migration-progressiv-on-touch-stufe.md)
 - 2026-11-13 — [Angebotsseite zeigt Speicherbandbreite und Parallelität je Hardware (Issue #62)](decisions/2026-11-13-angebotsseite-zeigt-bandbreite-und-parallelitaet.md)
+- 2026-12-08 — [Gratis-Modelle-Seite: deterministische Ernte, kuratierter Katalog, Fundstellen-Archiv (Issue #67)](decisions/2026-12-08-gratis-modelle-seite-mit-ernte-und-fundstellen.md)
 
 ## In Evaluierung
 - Hardware-Optionen (AMD Strix Halo, Mac Mini Pro, DGX Spark) — siehe Issues #2, #5, #7

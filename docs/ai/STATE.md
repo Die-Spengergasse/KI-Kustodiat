@@ -3,7 +3,7 @@ type: State
 title: State
 description: Aktueller Projektstatus mit Fokus, abgeschlossenen und offenen Aufgaben.
 tags: [ki-kustodiat, state]
-generated: { by: opencode/knowledge-persistence, at: 2026-11-20T14:15:00Z }
+generated: { by: opencode/knowledge-persistence, at: 2026-12-08T09:10:00Z }
 verified: { by: opencode/knowledge-persistence, at: 2026-11-20T14:15:00Z }
 status: stable
 ---
@@ -11,7 +11,22 @@ status: stable
 # STATE — KI-Kustodiat
 
 ## Current Focus
-2026-11-20: **Admin-Guthaben-GUI live auf kik (#64 geschlossen, Slice von #49)** — `/tokens/admin`
+2026-12-08: **Gratis-Modelle-Seite live mit wöchentlichem Job (#67)** — Route
+`/gratis-modelle` (Startseiten-Kachel + Angebots-Querverweis), wöchentlicher
+Lauf Di 06:00 (`update-gratis-modelle.timer`): `harvest.mjs` erntet offizielle
+Endpoints (OpenRouter, OpenCode Console, NVIDIA) ohne LLM, der Agent kuratiert
+`docs/Recherche/gratis-modelle/` (anbieter/katalog/fundstellen/quellen),
+`validate.mjs` + `render.mjs` erzeugen die Seite deterministisch, dann
+Vitest/Playwright-Gates, Commit und Deploy. 6 geprüfte Anbieter (OpenRouter,
+OpenCode Console, NVIDIA NIM, Groq, Google AI Studio, Cloudflare Workers AI),
+44 katalogisierte Modelle, 3 HN-Fundstellen; ausgeschlossen mit Grund u. a.
+Cerebras (Trial erst mit Zahlungsmethode), GitHub Models (eingestellt
+30.07.2026), Mistral (kein Gratis-API-Plan), HF (Free-Credit entfallen),
+GitLab Duo (Abo), QVAC/LM Studio (lokal). Reddit bewusst nicht angebunden
+(OAuth-Registrierung scheitert, HTML Bot-Challenge) — Unlock-Pfad im
+Suchprotokoll. Datiertes Muster „Ernte ohne LLM → Agent kuratiert → Renderer
+schreibt" als ADR `decisions/2026-12-08-gratis-modelle-seite-mit-ernte-und-fundstellen.md`.
+Davor 2026-11-20: **Admin-Guthaben-GUI live auf kik (#64 geschlossen, Slice von #49)** — `/tokens/admin`
 (nur Rolle `admin`) erhöht das Monatskontingent eines Kontos über
 `POST /user/update`, verbucht die Erhöhung als einmalige Gutschrift in
 `portal.credit_grant` (Drizzle `0002_*`) und schreibt `credit_granted` ins

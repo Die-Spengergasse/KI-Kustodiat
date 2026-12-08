@@ -3,12 +3,28 @@ type: State Archive
 title: "Completed 2026 (Archiv)"
 description: "Abgeschlossene Arbeiten aus STATE.md, ausgelagert am 2026-11-07."
 tags: [ki-kustodiat, state, archive]
-generated: { by: opencode/knowledge-persistence, at: 2026-11-20T14:15:00Z }
+generated: { by: opencode/knowledge-persistence, at: 2026-12-08T09:10:00Z }
 verified: { by: opencode/knowledge-persistence, at: 2026-11-20T14:15:00Z }
 status: stable
 ---
 
 # Completed 2026 — Archiv
+
+## 2026-12-08 — Gratis-Modelle-Seite mit wöchentlichem Job (#67, geschlossen)
+Route `/gratis-modelle` (Startseiten-Kachel, Angebots-Querverweis inkl.
+update-offers-Skill) plus deterministische Pipeline `scripts/gratis-modelle/`
+(harvest/validate/render, `node --test`), kuratierte Daten
+`docs/Recherche/gratis-modelle/` (anbieter.json, katalog.json mit 44 Modellen,
+fundstellen.jsonl, quellen.md), Skill `update-gratis-modelle`, Runner
+`scripts/run-gratis-modelle-job.sh`, Units `update-gratis-modelle.{service,timer}`
+(intern, Di 06:00). Entscheidung: Ernte ohne LLM → Agent kuratiert → Renderer
+schreibt (`decisions/2026-12-08-…gratis-modelle…`). Fundstücke unterwegs:
+`models.dev` für Modell-Ernte unbrauchbar (OpenCode 57 vs. 12 offiziell),
+GitHub Models eingestellt (30.07.2026), Mistral ohne Gratis-API-Plan,
+HF-Free-Credit entfallen, Cerebras erst mit Zahlungsmethode, NVIDIA offiziell
+ohne Kreditkarte, OpenRouter routet Free-Anfragen standardmäßig auch zu
+Trainings-Anbietern, SearXNG-Kette fiel bei zwei Subagent-Läufen komplett aus
+(still, 0 Treffer).
 
 Unverändert aus `STATE.md` ausgelagert (Stufe 2, Phase 3, #60);
 chronologische Abschluss-Historie des Projekts.
