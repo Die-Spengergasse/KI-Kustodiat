@@ -4,8 +4,8 @@
     "womit_anfangen": [
       "Coding im eigenen Editor: OpenCode Console — die Free-Modelle laufen nur im OpenCode-Client, die Anmeldung genügt.",
       "Eigene Skripte und Werkzeuge: OpenRouter mit einem :free-Modell — OpenAI-kompatibel, 50 Anfragen pro Tag ohne Guthaben.",
-      "Sprache zu Text: Whisper large-v3 bei Groq im Free Plan (2.000 Audio-Sekunden pro Tag).",
-      "Besonders großer Kontext: Nemotron 3.5 Lightning bei OpenRouter mit einer Million Token.",
+      "Sprache zu Text: Whisper large-v3 bei Groq im Free Plan (7.200 Audio-Sekunden pro Tag).",
+      "Besonders großer Kontext: Nemotron 3.5 Lightning oder GLM 5.3 bei OpenRouter mit rund einer Million Token.",
       "Im Browser ohne Einrichtung: Google AI Studio — Free Tier mit Chat, Sprachausgabe, Spracherkennung und Embeddings; die Gratis-Inhalte dürfen zum Produkttraining genutzt werden."
     ]
   },
@@ -36,7 +36,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -66,7 +66,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -96,7 +96,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -127,7 +127,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -156,7 +156,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -185,7 +185,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -212,7 +212,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -239,7 +239,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -268,7 +268,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -298,7 +298,7 @@
       "datenschutz": null,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "aktiv"
+      "status": "weg"
     },
     {
       "schluessel": "openrouter::stealth/tinsel-alpha",
@@ -325,7 +325,7 @@
       "datenschutz": null,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "aktiv"
+      "status": "weg"
     },
     {
       "schluessel": "openrouter::google/lyria-3-pro-preview",
@@ -353,7 +353,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -382,7 +382,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -415,7 +415,7 @@
         "quelle": "https://opencode.ai/docs/zen/"
       },
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -446,7 +446,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -477,7 +477,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -510,7 +510,7 @@
         "quelle": "https://opencode.ai/docs/zen/"
       },
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -543,7 +543,7 @@
         "quelle": "https://opencode.ai/docs/zen/"
       },
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -576,7 +576,7 @@
       },
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "aktiv"
+      "status": "weg"
     },
     {
       "schluessel": "opencode::iceman-free",
@@ -608,7 +608,7 @@
         "quelle": "https://opencode.ai/docs/zen/"
       },
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -641,7 +641,7 @@
       },
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "aktiv"
+      "status": "weg"
     },
     {
       "schluessel": "opencode::flint-40b-free",
@@ -671,7 +671,7 @@
       },
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "aktiv"
+      "status": "weg"
     },
     {
       "schluessel": "opencode::hy4-flash-free",
@@ -700,7 +700,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -732,7 +732,7 @@
         "quelle": "https://opencode.ai/docs/zen/"
       },
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -759,7 +759,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -788,7 +788,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -815,7 +815,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -842,7 +842,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -873,7 +873,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -902,7 +902,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -929,7 +929,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -956,7 +956,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1333,7 +1333,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1360,7 +1360,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1389,7 +1389,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1418,7 +1418,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1447,7 +1447,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1478,7 +1478,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1508,7 +1508,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1538,7 +1538,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1568,7 +1568,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1598,7 +1598,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1628,7 +1628,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1660,7 +1660,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1691,7 +1691,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1718,7 +1718,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1745,7 +1745,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1772,7 +1772,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1799,7 +1799,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1826,7 +1826,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1853,7 +1853,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1880,7 +1880,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1909,7 +1909,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1938,7 +1938,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1967,7 +1967,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -1997,7 +1997,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -2026,7 +2026,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -2056,7 +2056,7 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     },
     {
@@ -2085,7 +2085,234 @@
       },
       "datenschutz": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::meta/muse-ember-1.1:free",
+      "anbieter": "openrouter",
+      "modell_id": "meta/muse-ember-1.1:free",
+      "name": "Muse Ember 1.1",
+      "firma": "Meta",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools",
+        "vision",
+        "audio"
+      ],
+      "coding_quelle": "https://openrouter.ai/meta/muse-ember-1.1:free",
+      "beschreibung": "Metas leichtgewichtiges Ausführungsmodell für viel Coding- und Agentenarbeit, Nachfolger von Muse Ember. Du nutzt es über OpenRouter als Gratis-Variante; Eingaben sind auch als Bild, Video, Datei oder Audio möglich.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Gratis-Variante über OpenRouter; Parameterzahl nicht veröffentlicht, keine offenen Gewichte.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::~z-ai/glm-latest:free",
+      "anbieter": "openrouter",
+      "modell_id": "~z-ai/glm-latest:free",
+      "name": "GLM Latest (Alias)",
+      "firma": "Z.ai",
+      "art": "alias",
+      "kontext": 1048576,
+      "parameter": "",
+      "parameter_quelle": "",
+      "faehigkeiten": [
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "",
+      "beschreibung": "Rollierender Alias: zeigt immer auf das jeweils neueste GLM-Modell von Z.ai. Der Name bleibt, das Modell dahinter kann wechseln.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "openrouter::z-ai/glm-5.3:free",
+      "anbieter": "openrouter",
+      "modell_id": "z-ai/glm-5.3:free",
+      "name": "GLM 5.3",
+      "firma": "Z.ai",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": "753 B",
+      "parameter_quelle": "https://huggingface.co/zai-org/GLM-5.3",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "https://huggingface.co/zai-org/GLM-5.3",
+      "beschreibung": "Großes Reasoning-Modell von Z.ai für anspruchsvolle Softwareentwicklung und lang laufende Agenten-Aufgaben. Mit 753 Mrd. Parametern, offenen Gewichten und einer Million Token Kontext; über OpenRouter als Gratis-Variante nutzbar.",
+      "benchmark": {
+        "text": "Hersteller-Benchmarks (Z.ai): Terminal Bench 2.1 88,2; Terminal Bench 3.0 28,3; DeepSWE v1.1 66,9.",
+        "quelle": "https://huggingface.co/zai-org/GLM-5.3"
+      },
+      "besonderheit": "Offen gewichtet; über OpenRouter als Gratis-Variante nutzbar.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::muse-ember-1.1-free",
+      "anbieter": "opencode",
+      "modell_id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "firma": "Meta",
+      "art": "sku",
+      "kontext": 1048576,
+      "parameter": null,
+      "parameter_quelle": null,
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools",
+        "vision"
+      ],
+      "coding_quelle": "https://openrouter.ai/meta/muse-ember-1.1:free",
+      "beschreibung": "Metas effizientes Reasoning-Modell für Agentenarbeit, befristet gratis im OpenCode-Client. Du reichst Text, Bilder, Videos oder PDFs ein und nutzt Tools; nur in bestimmten Regionen verfügbar.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Befristetes Gratis-Angebot; nur in bestimmten Regionen und mit eigenem Tageslimit. Laut OpenCode kein Training, aber 30 Tage Speicherung.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "protokollierung",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "opencode::flint-v1.1-free",
+      "anbieter": "opencode",
+      "modell_id": "flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "firma": "Recursive",
+      "art": "sku",
+      "kontext": 262144,
+      "parameter": "39,8 B (2,5B aktiv)",
+      "parameter_quelle": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools"
+      ],
+      "coding_quelle": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "beschreibung": "Offen gewichtetes MoE-Modell von Recursive für Coding-Agenten, trainiert für Tool-Nutzung und verschiedene Agenten-Harnesses. Befristet gratis im OpenCode-Client.",
+      "benchmark": {
+        "text": "Hersteller-Benchmarks (Recursive): SWE-bench Verified 76,6 %; Terminal-Bench 2.1 64,5 %; SWE-bench Pro v2 91,5 %.",
+        "quelle": "https://huggingface.co/RecursiveSI/flint-v1.1"
+      },
+      "besonderheit": "Während der Gratis-Phase dürfen die Prompts zum Training genutzt werden; 30 Tage Speicherung.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": {
+        "nutzung": "training",
+        "quelle": "https://opencode.ai/docs/zen/"
+      },
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::qwen/qwen4-35b-a3b",
+      "anbieter": "nvidia",
+      "modell_id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "firma": "Alibaba (Qwen)",
+      "art": "kontingent",
+      "kontext": 1048576,
+      "parameter": "35 B (3B aktiv)",
+      "parameter_quelle": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools",
+        "vision"
+      ],
+      "coding_quelle": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "beschreibung": "Qwen4-MoE-Modell von Alibaba mit 35 Mrd. Parametern (3 Mrd. aktiv), nativem 1M-Token-Kontext und Bildverständnis. Du findest es im NVIDIA-Trial-Katalog ohne Kreditkarte.",
+      "benchmark": {
+        "text": "",
+        "quelle": ""
+      },
+      "besonderheit": "Offene Gewichte (Apache 2.0); die NVIDIA-Schnittstelle nennt strukturierte Ausgaben, Denkmodus und Tool-Nutzung.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "aktiv"
+    },
+    {
+      "schluessel": "nvidia::thinkingmachines/inkling-2-mini",
+      "anbieter": "nvidia",
+      "modell_id": "thinkingmachines/inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "firma": "Thinking Machines Lab",
+      "art": "kontingent",
+      "kontext": 1048576,
+      "parameter": "26,4 B (5,4B aktiv)",
+      "parameter_quelle": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "faehigkeiten": [
+        "coding",
+        "reasoning",
+        "tools",
+        "vision"
+      ],
+      "coding_quelle": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "beschreibung": "Kleines multimodales MoE-Modell von Thinking Machines mit Text- und Bildeingabe und offenen Gewichten. Laut Hersteller für Coding-Assistenten, Tool-Nutzung und Agenten gedacht; im NVIDIA-Trial-Katalog verfügbar.",
+      "benchmark": {
+        "text": "Hersteller-Benchmarks (Thinking Machines): SWE-bench Pro v2 (Hard) 77,9 %; DeepSWE v1.1 48,2 %; Terminal Bench v4.0 5,6 %.",
+        "quelle": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      },
+      "besonderheit": "Offene Gewichte (Apache 2.0), rund 20 GB Checkpoint; der Hersteller warnt vor langen Reasoning-Schleifen und unzuverlässiger Tool-Nutzung.",
+      "tok_s": {
+        "text": "k. A.",
+        "quelle": ""
+      },
+      "datenschutz": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
       "status": "aktiv"
     }
   ]

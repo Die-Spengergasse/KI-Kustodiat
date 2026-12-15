@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-08",
+  "aktualisiert": "2026-12-15",
   "anbieter": [
     {
       "id": "openrouter",
@@ -20,7 +20,7 @@
       "datenschutz": {
         "nutzung": "training",
         "quelle": "https://openrouter.ai/docs/guides/privacy/provider-logging.md",
-        "stand": "2026-12-08"
+        "stand": "2026-12-15"
       },
       "quelle": "https://openrouter.ai/docs/api-reference/limits",
       "stand": "2026-12-08"
@@ -43,10 +43,10 @@
       "datenschutz": {
         "nutzung": "keine",
         "quelle": "https://opencode.ai/docs/zen/",
-        "stand": "2026-12-08"
+        "stand": "2026-12-15"
       },
       "quelle": "https://opencode.ai/docs/zen/",
-      "stand": "2026-12-08"
+      "stand": "2026-12-15"
     },
     {
       "id": "nvidia",
